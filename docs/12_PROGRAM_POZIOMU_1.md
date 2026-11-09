@@ -142,6 +142,8 @@ Zakres: jedna spokojnie siedząca osoba, Av, ostrość na twarzy/oku, kontrola z
 
 ### L1-10. Zatrzymuję ruch na zdjęciu
 
+Zakres zatwierdzony 09.11.2026 (D-099). Zmiana względem programu: w ćwiczeniu strumień wody z kranu zamiast łyżeczki.
+
 **Cel:** zobaczyć wpływ czasu naświetlania na poruszający się obiekt.
 
 Zakres: Tv, krótszy i dłuższy czas, ruch obiektu a poruszenie aparatu. To lekcja czasu; nie dokładamy jeszcze śledzenia osoby zbliżającej się do aparatu.

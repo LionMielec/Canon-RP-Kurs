@@ -1085,3 +1085,19 @@ Zatwierdzone 01.11.2026.
 - Odebrane przez właściciela na zrzutach „przed i po” 01.11.2026; scalone do main i wgrane na serwer skryptem production/hosting/deploy.sh (D-082).
 
 Zasada: **najpierw widać, czego lekcja uczy.**
+
+## D-099 — L1-10: zakres zatwierdzony (brama 1)
+Zatwierdzone 09.11.2026.
+
+- Cel: Ania widzi, że krótki czas zatrzymuje ruch, a dłuższy zostawia smugę.
+- Nowa rzecz: tryb Tv (jedno położenie przed Av na pokrętle trybów) i zmiana czasu głównym pokrętłem; nazwa „czas naświetlania” raz, po pokazaniu efektu.
+- Punkt startowy: Av, znacznik przy 0, jeden punkt ostrości (koniec L1-09).
+- Ćwiczenie: cienki strumień wody z kranu zamiast łyżeczki z programu — płynie zawsze tak samo, Ania ma obie ręce na aparacie; ostrość na wylewce kranu (nieruchoma, w tej samej odległości co woda); dwa zdjęcia z tego samego miejsca: 1/60 i 1/500.
+- Lekcja mówi wprost: rozmazany cały kadr — poruszenie aparatu; rozmazana tylko woda — ruch przedmiotu. Przy krótkim czasie zdjęcie nie ciemnieje, bo aparat sam dobiera liczbę przy F; gdy coś miga — jaśniejsze miejsce.
+- Na koniec lekcji aparat zostaje w Tv (L1-11 też z niego korzysta).
+- Pomijamy: śledzenie ostrości (L1-11), ISO jako temat (L1-12), tryb M, zdjęcia seryjne, celowe smugi jako efekt artystyczny, statyw, tryb Sport.
+- Materiały kierunkowo: V01 — para 1/60 i 1/500 tego samego strumienia (forma do decyzji przy bramie 2); V02 — pokrętło trybów z Tv; V03 — dolny pasek ekranu z czasem; V04 — karta przed ćwiczeniem.
+- Źródła zewnętrzne (przeczytane przez Claude w czacie): Canon Asia SNAPSHOT „Camera Basics #2: Shutter Speed”; Canon UK „5 techniques for water photography” (około 1/500 do zatrzymania rozbryzgów, tryb Tv); Canon Europe „Sharper photos”.
+- Do sprawdzenia na aparacie przed bramą 2: czy czułość ISO jest na Auto.
+
+Zasada: **krótki czas — zatrzymany ruch.**
