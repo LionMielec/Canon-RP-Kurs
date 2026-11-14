@@ -1101,3 +1101,15 @@ Zatwierdzone 09.11.2026.
 - Do sprawdzenia na aparacie przed bramą 2: czy czułość ISO jest na Auto.
 
 Zasada: **krótki czas — zatrzymany ruch.**
+
+## D-100 — Dostęp Ani do kursu: gotowy
+Zatwierdzone 14.11.2026. Realizuje D-082; zmienia D-082 w punkcie automatycznego łączenia.
+
+- 14.11.2026 na iPhonie Ani: aplikacja Tailscale zainstalowana, Ania zalogowana na własne konto (Apple ID) — powstała jej osobna sieć Tailscale; zaproszenie do serwera hermes-vps-1 przyjęte (link jednorazowy, wykorzystany przed terminem wygaśnięcia).
+- Kurs otwiera się na iPhonie Ani w Safari i z ikony na ekranie początkowym; test właściciela zaliczony.
+- Wygasanie klucza (domyślnie 180 dni) wyłączone: na iPhonie Ani — w jej panelu Tailscale; na hermes-vps-1 — w panelu właściciela. Serwera udostępnionego nie można oznaczyć tagiem, więc wygasanie trzeba było wyłączyć ręcznie.
+- Automatyczne łączenie: bez własnych reguł VPN On Demand. Aplikacja Tailscale na iOS sama utrzymuje połączenie, dopóki jej przełącznik jest włączony (także po restarcie i aktualizacji); własne reguły wyłączyłyby to zachowanie. Ania nie wyłącza przełącznika w Tailscale.
+- Odrzucone: własne reguły VPN On Demand (łączenie tylko przy otwarciu kursu) — więcej ustawień, brak korzyści dla Ani.
+- Otwarte: pełne potwierdzenie D-088 na iPhonie Ani — ikona pokazuje nową lekcję bez ponownego dodawania; przy wgraniu L1-10.
+
+Zasada: **Ania ma stały dostęp; nic nie wygasa samo.**

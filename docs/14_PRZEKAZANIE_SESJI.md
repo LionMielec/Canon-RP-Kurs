@@ -343,3 +343,21 @@ Nowa rozmowa w projekcie claude.ai (D-068). Claude w czacie czyta całą aktywn�
 - Na prośbę właściciela: czytelniejsze nagłówki w spisie lekcji i na pierwszym ekranie lekcji (D-098); odebrane, scalone, na serwerze.
 - Nowa karta w spisie lekcji (od L1-10) ma układ jak karty 01–09 po D-098.
 - Start następnej sesji bez zmian: nowa rozmowa (D-068); L1-10 albo audyt źródeł lekcji 1–8 — do decyzji właściciela.
+
+## HANDOFF 14.11.2026 — dostęp Ani (D-100)
+
+### Wykonane
+- iPhone Ani podłączony do kursu: Tailscale na jej własnym koncie, zaproszenie przyjęte, ikona kursu na ekranie początkowym, kurs działa (D-100).
+- Wygasanie klucza wyłączone na iPhonie Ani i na hermes-vps-1.
+
+### Uwagi
+- Panel Tailscale i ekrany powitalne są po angielsku; właściciel nie zna angielskiego — przy pracy w panelu Claude w czacie tłumaczy każdy ekran po polsku i mówi dokładnie, w co stuknąć.
+- W panelu właściciela przy hermes-vps-1 widać „Shared out +1” (udostępniony Ani).
+
+### Otwarte
+- L1-10: zakres zatwierdzony (D-099); dalsza praca czeka na zdjęcia V01 właściciela przy kranie (wariant A, prawdziwe zdjęcia aparatem Ani), w dzień, przy świetle z okna, z wyłączoną lampą.
+- Pełne potwierdzenie D-088 na iPhonie Ani — przy wgraniu L1-10.
+- Bez zmian: audyt źródeł lekcji 1–8; L1-07–L1-09 na aparacie; etapy 3–4 sprawdzania (L1-04–L1-06) i poprawka po nich; stara wersja L1-01 i L1-02 na ChatGPT Sites; co jeszcze może dać serwer; ewentualne rozszerzenie D-056 na rodzinę; stałe wczytywanie klucza administratora SSH na Macu.
+
+### Start następnej sesji
+Kontynuacja w projekcie claude.ai. Claude w czacie czyta całą aktywną dokumentację. Następny cel: sesja zdjęciowa L1-10 przy kranie (dzień).

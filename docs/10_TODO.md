@@ -174,7 +174,7 @@ Wcześniejsze sekcje są historyczne; role według D-047.
 - [x] L1-07 „Rozmywam tło” — od zakresu (brama 1). — D-086
 
 ## OTWARTE PO HOSTINGU — 17.10.2026
-- [ ] iPhone Ani: Tailscale, przyjęcie zaproszenia, VPN On Demand, ikona; test na iPhonie 17 Pro Max.
+- [x] iPhone Ani: Tailscale, przyjęcie zaproszenia, VPN On Demand, ikona; test na iPhonie 17 Pro Max. — D-100 (bez własnych reguł VPN On Demand)
 - [ ] Stara wersja L1-01 i L1-02 na ChatGPT Sites — decyzja o wyłączeniu.
 - [x] Serwer: zaległe aktualizacje i wymagany restart — osobno, za zgodą właściciela (działa Hermes). — aktualizacje zrobione 30.10.2026, restart niewymagany (D-088)
 - [ ] Pytanie właściciela, co jeszcze może dać serwer — do omówienia.
@@ -188,6 +188,10 @@ Wcześniejsze sekcje są historyczne; role według D-047.
 ## OTWARTE PO 01.11.2026
 - [ ] Audyt tylko do odczytu: porównanie każdej informacji z lekcji 1–8 z zapisanymi źródłami (prośba właściciela z 01.11.2026) — kiedy właściciel zdecyduje.
 - [ ] Pełne potwierdzenie D-088: ikona kursu na iPhonie pokazuje lekcję 9 bez ponownego dodawania.
-- [ ] iPhone Ani: Tailscale, przyjęcie zaproszenia (wygasa około 16.11.2026), VPN On Demand, ikona; test na iPhonie 17 Pro Max.
+- [x] iPhone Ani: Tailscale, przyjęcie zaproszenia (wygasa około 16.11.2026), VPN On Demand, ikona; test na iPhonie 17 Pro Max. — D-100, 14.11.2026
 - [ ] L1-09 do sprawdzenia na aparacie: lista w docs/L1-09_ZRODLA_INSTRUKCJA.md.
 - [ ] Bez zmian: L1-07 i L1-08 na aparacie; etapy 3–4 sprawdzania (L1-04–L1-06) i poprawka po nich; stara wersja L1-01 i L1-02 na ChatGPT Sites; co jeszcze może dać serwer; ewentualne rozszerzenie D-056 na rodzinę; stałe wczytywanie klucza administratora SSH na Macu.
+
+## OTWARTE PO 14.11.2026
+- [ ] L1-10: sesja zdjęciowa V01 przy kranie (dzień, światło z okna, lampa wyłączona), potem odpowiedzi właściciela na pytania tak/nie i dalsza praca nad lekcją.
+- [ ] Pełne potwierdzenie D-088 na iPhonie Ani — przy wgraniu L1-10.
