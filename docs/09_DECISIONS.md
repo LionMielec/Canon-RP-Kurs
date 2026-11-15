@@ -1113,3 +1113,13 @@ Zatwierdzone 14.11.2026. Realizuje D-082; zmienia D-082 w punkcie automatycznego
 - Otwarte: pełne potwierdzenie D-088 na iPhonie Ani — ikona pokazuje nową lekcję bez ponownego dodawania; przy wgraniu L1-10.
 
 Zasada: **Ania ma stały dostęp; nic nie wygasa samo.**
+
+## D-101 — Całkowity zakaz domysłów; każdy krok potwierdzony w źródle
+Zatwierdzone 15.11.2026. Zaostrza zasadę Z-3 (docs/23, nakaz 2).
+
+- 15.11.2026, podczas sesji zdjęciowej do L1-10, Claude w czacie podał właścicielowi krok oparty na domyśle: „karta pamięci jest pod klapką z boku aparatu, po prawej stronie”. To było błędne. Według instrukcji Canon karta jest pod wspólną klapką karty i akumulatora, na spodzie aparatu. Claude w czacie sprawdził to w źródle dopiero po zwróceniu uwagi przez właściciela.
+- W tej samej sesji bez sprawdzenia w źródle podane były też: wygląd przycisku odtwarzania („z trójkątem”), przeglądanie zdjęć głównym pokrętłem oraz to, że aparat przez Bluetooth tylko łączy się z telefonem, a zdjęcia wysyła przez Wi-Fi. Te informacje pozostają NIEZWERYFIKOWANE do czasu sprawdzenia w instrukcji Canon.
+- Ocena właściciela: opieranie się na domysłach jest w tym projekcie niedopuszczalne.
+- Od teraz: całkowity zakaz opierania się na domysłach. Claude w czacie potwierdza w źródle każdy krok, zanim poda go właścicielowi — przy aparacie w instrukcji Canon EOS RP, przy innych urządzeniach i programach na oficjalnej stronie producenta, przy stanie projektu w repozytorium. Gdy źródła nie ma, mówi to wprost i najpierw sprawdza; kroku nie podaje.
+
+Zasada: **żadnych domysłów — każdy krok ze źródła.**
