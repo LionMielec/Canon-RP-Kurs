@@ -193,5 +193,12 @@ Wcześniejsze sekcje są historyczne; role według D-047.
 - [ ] Bez zmian: L1-07 i L1-08 na aparacie; etapy 3–4 sprawdzania (L1-04–L1-06) i poprawka po nich; stara wersja L1-01 i L1-02 na ChatGPT Sites; co jeszcze może dać serwer; ewentualne rozszerzenie D-056 na rodzinę; stałe wczytywanie klucza administratora SSH na Macu.
 
 ## OTWARTE PO 14.11.2026
-- [ ] L1-10: sesja zdjęciowa V01 przy kranie (dzień, światło z okna, lampa wyłączona), potem odpowiedzi właściciela na pytania tak/nie i dalsza praca nad lekcją.
+- [x] L1-10: sesja zdjęciowa V01 przy kranie (dzień, światło z okna, lampa wyłączona), potem odpowiedzi właściciela na pytania tak/nie i dalsza praca nad lekcją. — sesja 15.11.2026; V01 ostatecznie z Higgsfield (D-102)
 - [ ] Pełne potwierdzenie D-088 na iPhonie Ani — przy wgraniu L1-10.
+
+## OTWARTE PO 17.12.2026
+- [ ] L1-10: odbiór w aplikacji (brama 3) — gałąź wip/l1-10; wycinki V01, V02, V03, V04 i V05 czekają na akceptację.
+- [ ] L1-10 na aparacie: punkt 6 (jasność przy 1/500), 11 (pasy przy świetle lampy) i 12 ([C.Fn I-6]) z listy w docs/L1-10_ZRODLA_INSTRUKCJA.md.
+- [ ] L1-10: link do L1-11 w zakończeniu („w następnej lekcji”), gdy L1-11 powstanie (D-103).
+- [ ] L1-13: sześć par zdjęć.
+- [ ] L1-11: próba zdjęcia w Nano Banana 3.

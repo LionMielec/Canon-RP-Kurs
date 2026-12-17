@@ -52,7 +52,7 @@ L1-07-V02: pokrętło trybów z wyraźnie zaznaczonym napisem Av.
 
 ## L1-07-S03 — Sprawdź punkt ostrości
 
-Spójrz na ekran. Na środku powinien być jeden mały kwadrat — Twój punkt ostrości z lekcji 4.
+Spójrz na ekran. Na środku powinien być jeden mały kwadrat — Twój punkt ostrości z [[L1-04|lekcji 4]].
 
 Jeśli widzisz coś innego, ustaw go jeszcze raz, tak jak w kroku [[L1-04-S04|Ustaw jeden punkt ostrości]].
 
@@ -132,10 +132,10 @@ Dokończ zdanie:
 Tło jest pewnie za blisko przedmiotu. Ustaw przedmiot tak, żeby tło było dalej, i spróbuj jeszcze raz. Im dalej tło za przedmiotem, tym bardziej się rozmywa.
 
 **Całe zdjęcie jest rozmazane, także przedmiot.**
-To poruszenie. Przejdź w jaśniejsze miejsce, trzymaj aparat tak jak w [[L1-01-S03|lekcji 1]] i naciśnij spust spokojnie. O czasie będzie osobna lekcja.
+To poruszenie. Przejdź w jaśniejsze miejsce, trzymaj aparat tak jak w [[L1-01-S03|lekcji 1]] i naciśnij spust spokojnie. O czasie opowiada [[L1-10|lekcja 10]].
 
 **Obracam pokrętło, a zmienia się jasność, nie liczba przy F.**
-To pokrętło przy LOCK — zmienia jasność, jak w lekcji 5. Liczbę przy F zmienia główne pokrętło, przy spuście. Wróć znacznikiem do 0.
+To pokrętło przy LOCK — zmienia jasność, jak w [[L1-05|lekcji 5]]. Liczbę przy F zmienia główne pokrętło, przy spuście. Wróć znacznikiem do 0.
 
 **Liczba przy F nie chce się zmienić.**
 Spójrz na pokrętło trybów: czy przy kresce jest Av?
@@ -151,7 +151,7 @@ Jest za jasno albo za ciemno. Gdy miga 1/4000, przejdź w cień. Gdy miga 30", p
 
 ## Na koniec lekcji
 - Sprawdź, że znacznik stoi przy 0.
-- Zostaw aparat w trybie **Av** — w następnej lekcji też z niego korzystamy.
+- Zostaw aparat w trybie **Av** — w [[L1-08|następnej lekcji]] też z niego korzystamy.
 
 ## Kiedy lekcja jest ukończona?
 Lekcja jest ukończona, jeżeli potrafisz:

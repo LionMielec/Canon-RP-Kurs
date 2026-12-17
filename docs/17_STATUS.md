@@ -118,3 +118,7 @@ Szczegóły w handoffie 01.11.2026 (L1-09).
 - Następny cel: zdjęcia V01 do L1-10 przy kranie (dzień).
 
 Szczegóły w handoffie 14.11.2026.
+
+## Stan — 17.12.2026 (L1-10)
+- L1-10 „Zatrzymuję ruch na zdjęciu”: tekst i para V01 z Higgsfield zatwierdzone (D-102); odsyłacze w lekcjach 4, 7, 8 i 9 uzupełnione (D-103).
+- Wdrożona na gałęzi wip/l1-10; czeka na odbiór w aplikacji (brama 3). Nieopublikowana, nie w main.

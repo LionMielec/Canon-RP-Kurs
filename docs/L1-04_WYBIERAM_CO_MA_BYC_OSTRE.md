@@ -95,7 +95,7 @@ Jeśli po naciśnięciu Q/SET nie widzisz tych napisów, zajrzyj do części [[L
 
 W Twoim aparacie dotknięcie ekranu nie robi zdjęcia — tylko wskazuje miejsce.
 
-Wolisz przyciski? Naciśnij **przycisk lupy** — ten sam, którym w lekcji 2 [[L1-02-S04|powiększałaś zdjęcie]] — i przesuwaj punkt ostrości przyciskami tylnego wybieraka. Gdy jest na przedmiocie, naciśnij **Q/SET**.
+Wolisz przyciski? Naciśnij **przycisk lupy** — ten sam, którym w [[L1-02-S04|lekcji 2]] powiększałaś zdjęcie — i przesuwaj punkt ostrości przyciskami tylnego wybieraka. Gdy jest na przedmiocie, naciśnij **Q/SET**.
 
 Aby wrócić z punktem ostrości na środek: naciśnij przycisk lupy, a potem **przycisk kosza**.
 
@@ -199,7 +199,7 @@ Aparat mówi w ten sposób: „tu nie mam się czego złapać”. Przesuń punkt
 
 ## Na koniec lekcji
 - Ustaw punkt ostrości z powrotem na środku: przycisk lupy, potem przycisk kosza.
-- Zostaw aparat w trybie **P** — w następnej lekcji też z niego korzystamy.
+- Zostaw aparat w trybie **P** — w [[L1-05|następnej lekcji]] też z niego korzystamy.
 
 ## Kiedy lekcja jest ukończona?
 

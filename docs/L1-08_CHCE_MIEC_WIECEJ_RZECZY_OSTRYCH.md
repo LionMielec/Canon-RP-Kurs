@@ -6,7 +6,7 @@
 
 ## Cel lekcji
 Po tej lekcji:
-- zobaczysz, że to samo ustawienie co w lekcji 7 może sprawić, że ostrych jest kilka rzeczy naraz,
+- zobaczysz, że to samo ustawienie co w [[L1-07|lekcji 7]] może sprawić, że ostrych jest kilka rzeczy naraz,
 - ustawisz większą liczbę przy F głównym pokrętłem,
 - zrobisz trzy zdjęcia tego samego kadru i wybierzesz to, na którym potrzebne rzeczy są czytelne.
 
@@ -42,7 +42,7 @@ L1-08-V01: trzy zdjęcia tej samej sceny — F1.8, F4.0 i F8. Zmienia się tylko
 
 ## L1-08-S02 — Sprawdź, czy aparat jest gotowy
 
-Przy kresce na pokrętle trybów powinno stać **Av**. Na ekranie powinien być jeden punkt ostrości, jak w lekcji 4.
+Przy kresce na pokrętle trybów powinno stać **Av**. Na ekranie powinien być jeden punkt ostrości, jak w [[L1-04|lekcji 4]].
 
 Jeśli widzisz coś innego, ustaw go jeszcze raz, tak jak w kroku [[L1-04-S04|Ustaw jeden punkt ostrości]].
 
@@ -144,7 +144,7 @@ Jest za jasno albo za ciemno. Gdy miga 30", przejdź w jaśniejsze miejsce. Gdy 
 
 ## Na koniec lekcji
 - Sprawdź, że znacznik stoi przy 0.
-- Zostaw aparat w trybie **Av** — w następnej lekcji też z niego korzystamy.
+- Zostaw aparat w trybie **Av** — w [[L1-09|następnej lekcji]] też z niego korzystamy.
 
 ## Kiedy lekcja jest ukończona?
 Lekcja jest ukończona, jeżeli potrafisz:

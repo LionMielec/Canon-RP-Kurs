@@ -24,8 +24,9 @@ Dokumenty historyczne są w `docs/archiwum/` (D-068).
 - L1-08 — odebrana w aplikacji 30.10.2026 (D-092); w main i na serwerze.
 - L1-09 — odebrana w aplikacji 01.11.2026 (D-097); w main i na serwerze.
 - L1-04–L1-09 — czekają na sprawdzenie na aparacie Ani.
-- Hosting gotowy (D-082), odświeżanie na iPhonie naprawione (D-088); iPhone Ani podłączony 14.11.2026 (D-100); L1-10 — zakres zatwierdzony (D-099), czeka na zdjęcia V01 przy kranie; etapy 3–4 sprawdzania na aparacie, gdy aparat będzie dostępny.
-- L1-10–L1-14 — program roboczy, analizowany kolejno.
+- Hosting gotowy (D-082), odświeżanie na iPhonie naprawione (D-088); iPhone Ani podłączony 14.11.2026 (D-100); etapy 3–4 sprawdzania na aparacie, gdy aparat będzie dostępny.
+- L1-10 — stan na 17.12.2026: tekst i V01 zatwierdzone (D-102); wdrożona na gałęzi wip/l1-10, czeka na odbiór w aplikacji (brama 3); nieopublikowana.
+- L1-11–L1-14 — program roboczy, analizowany kolejno.
 
 ## Zasady, których nie otwieramy ponownie
 - obecna ikona, kolorystyka i kierunek wizualny zostają,

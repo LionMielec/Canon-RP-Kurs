@@ -1,6 +1,6 @@
 # 24 — Słownik nazw
 
-Stan: 01.11.2026. Dokument produkcyjny; obejmuje lekcje L1-01–L1-09.
+Stan: 17.12.2026. Dokument produkcyjny; obejmuje lekcje L1-01–L1-10.
 
 Każdy przycisk, pokrętło, napis, ikona i pojęcie ma w całym kursie jedną nazwę (D-063). Rozstrzygnięcia właściciela zapisuje D-066. Nazwę wybieramy według reguły z D-065: najpierw napis na aparacie Ani albo na jego ekranie; gdy napisu nie ma — nazwa z zatwierdzonych lekcji L1-01 i L1-02; gdy i tam jej nie ma — jedna prosta nazwa opisowa, nadana raz. Inne określenie może pojawić się najwyżej raz w lekcji, jako opis wyglądu.
 
@@ -62,5 +62,9 @@ Nowa nazwa trafia do tej tabeli, zanim zostanie użyta w lekcji.
 | Zdjęcie osoby, na którym najważniejsza jest twarz | portret | pojęcie, lekcja L1-09 | — |
 | Oko osoby, które jest bliżej aparatu | bliższe oko | nadana, lekcja L1-09 | „oko, które jest bliżej aparatu” |
 | Oko osoby, które jest dalej od aparatu | dalsze oko | nadana, lekcja L1-09 | — |
+| Tryb na pokrętle trybów używany od L1-10 | Tv | napis na aparacie | — |
+| Ułamek na dole ekranu, po lewej (np. 1/125) | czas | nadana, lekcja L1-10 | „jak długo aparat zbiera światło do jednego zdjęcia” |
+| To, co Ania zmienia w trybie Tv | czas naświetlania | pojęcie, lekcja L1-10 — użyte raz w lekcji | — |
+| Metalowa końcówka kranu, z której leci woda | koniec kranu | nadana, lekcja L1-10 | „tam, skąd wylatuje woda” |
 
 Napisy z menu aparatu zapisujemy dokładnie tak, jak na ekranie — także wtedy, gdy zawierają słowa, których sami nie używamy (np. „Wyśw. punktu AF”).
