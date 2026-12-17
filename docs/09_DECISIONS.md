@@ -1133,6 +1133,7 @@ Tekst zatwierdzony 19.11.2026, para zdjęć V01 zatwierdzona 17.12.2026. Realizu
 - Na prawdziwym zdjęciu przy 1/500 krople mogą być mniej idealne niż na obrazie.
 - „Wylewka” zastąpiona przez „koniec kranu”.
 - Nowe nazwy w słowniku: Tv, czas, czas naświetlania, koniec kranu.
+- 17.12.2026: w ćwiczeniu usunięta odległość „około metra”, bo z tego miejsca łokcie mogą nie sięgać blatu; dodana możliwość trzymania łokci przy ciele.
 
 Zasada: **para zmienia tylko jedno — czas.**
 

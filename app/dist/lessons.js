@@ -2858,7 +2858,7 @@ window.CANON_LESSONS = [
       "title": "Ten sam strumień, dwa czasy",
       "blocks": [
         {
-          "text": "Kran jest cierpliwym modelem: woda leci zawsze tak samo i nie prosi o przerwę.\n\n**Przygotuj miejsce**\n\n1. Odkręć kran, a potem przykręcaj go powoli, aż strumień będzie cienki i na dole zacznie się rozpadać na krople.\n2. Stań około metra od kranu, z dala od wody. Ręce i aparat muszą być suche.\n3. Ustaw aparat poziomo: w kadrze koniec kranu, cały strumień i kawałek zlewu.\n4. Oprzyj łokcie o blat. Między zdjęciami nie zmieniaj miejsca.\n\n**Zdjęcie 1 — 1/60**\n\n1. Sprawdź, że na dole ekranu jest 1/60.\n2. Dotknij ekranu na **końcu kranu** — tam, skąd wylatuje woda. Nie na wodzie: kran stoi w miejscu, więc aparatowi łatwiej na nim ustawić ostrość, a woda leci tuż obok, w tej samej odległości.\n3. Naciśnij spust do połowy. Punkt ostrości na końcu kranu robi się **zielony**. Spokojnie dociśnij spust do końca."
+          "text": "Kran jest cierpliwym modelem: woda leci zawsze tak samo i nie prosi o przerwę.\n\n**Przygotuj miejsce**\n\n1. Odkręć kran, a potem przykręcaj go powoli, aż strumień będzie cienki i na dole zacznie się rozpadać na krople.\n2. Stań tak, żeby woda nie pryskała na aparat. Ręce i aparat muszą być suche.\n3. Ustaw aparat poziomo: w kadrze koniec kranu, cały strumień i kawałek zlewu. Jeśli się nie mieszczą, odsuń się trochę.\n4. Oprzyj łokcie o blat, a jeśli nie sięgasz, trzymaj je przy ciele. Między zdjęciami nie zmieniaj miejsca.\n\n**Zdjęcie 1 — 1/60**\n\n1. Sprawdź, że na dole ekranu jest 1/60.\n2. Dotknij ekranu na **końcu kranu** — tam, skąd wylatuje woda. Nie na wodzie: kran stoi w miejscu, więc aparatowi łatwiej na nim ustawić ostrość, a woda leci tuż obok, w tej samej odległości.\n3. Naciśnij spust do połowy. Punkt ostrości na końcu kranu robi się **zielony**. Spokojnie dociśnij spust do końca."
         },
         {
           "asset": "L1-04-V08",
@@ -2881,7 +2881,7 @@ window.CANON_LESSONS = [
       "title": "Jeśli coś nie działa",
       "blocks": [
         {
-          "text": "**Na obu zdjęciach woda wygląda prawie tak samo.**  \nStrumień jest za gruby i za gładki. Przykręć kran, aż strumień zrobi się cienki i na dole zacznie się rozpadać na krople. Zrób oba zdjęcia jeszcze raz.\n\n**Całe zdjęcie jest rozmazane, także kran.**  \nTo aparat drgnął. Oprzyj łokcie o blat, trzymaj aparat tak jak w [[L1-01-S03|lekcji 1]] i naciśnij spust spokojnie.\n\n**Woda albo zlew są ostre, a koniec kranu nie.**  \nPunkt ostrości nie był na kranie. Dotknij ekranu na końcu kranu i sprawdź, czy zielony punkt jest właśnie tam.\n\n**Na dole ekranu miga liczba przy F.**  \nJest za ciemno na tak krótki czas. Odsłoń okno do końca albo poczekaj, aż za oknem się rozjaśni."
+          "text": "**Na obu zdjęciach woda wygląda prawie tak samo.**  \nStrumień jest za gruby i za gładki. Przykręć kran, aż strumień zrobi się cienki i na dole zacznie się rozpadać na krople. Zrób oba zdjęcia jeszcze raz.\n\n**Całe zdjęcie jest rozmazane, także kran.**  \nTo aparat drgnął. Oprzyj łokcie o blat albo trzymaj je przy ciele, trzymaj aparat tak jak w [[L1-01-S03|lekcji 1]] i naciśnij spust spokojnie.\n\n**Woda albo zlew są ostre, a koniec kranu nie.**  \nPunkt ostrości nie był na kranie. Dotknij ekranu na końcu kranu i sprawdź, czy zielony punkt jest właśnie tam.\n\n**Na dole ekranu miga liczba przy F.**  \nJest za ciemno na tak krótki czas. Odsłoń okno do końca albo poczekaj, aż za oknem się rozjaśni."
         },
         {
           "asset": "L1-10-V05",

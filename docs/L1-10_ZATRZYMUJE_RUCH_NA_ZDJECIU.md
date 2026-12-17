@@ -102,9 +102,9 @@ Kran jest cierpliwym modelem: woda leci zawsze tak samo i nie prosi o przerwę.
 
 ## Przygotuj miejsce
 1. Odkręć kran, a potem przykręcaj go powoli, aż strumień będzie cienki i na dole zacznie się rozpadać na krople.
-2. Stań około metra od kranu, z dala od wody. Ręce i aparat muszą być suche.
-3. Ustaw aparat poziomo: w kadrze koniec kranu, cały strumień i kawałek zlewu.
-4. Oprzyj łokcie o blat. Między zdjęciami nie zmieniaj miejsca.
+2. Stań tak, żeby woda nie pryskała na aparat. Ręce i aparat muszą być suche.
+3. Ustaw aparat poziomo: w kadrze koniec kranu, cały strumień i kawałek zlewu. Jeśli się nie mieszczą, odsuń się trochę.
+4. Oprzyj łokcie o blat, a jeśli nie sięgasz, trzymaj je przy ciele. Między zdjęciami nie zmieniaj miejsca.
 
 ## Zdjęcie 1 — 1/60
 1. Sprawdź, że na dole ekranu jest 1/60.
@@ -138,7 +138,7 @@ Dokończ zdanie:
 Strumień jest za gruby i za gładki. Przykręć kran, aż strumień zrobi się cienki i na dole zacznie się rozpadać na krople. Zrób oba zdjęcia jeszcze raz.
 
 **Całe zdjęcie jest rozmazane, także kran.**
-To aparat drgnął. Oprzyj łokcie o blat, trzymaj aparat tak jak w [[L1-01-S03|lekcji 1]] i naciśnij spust spokojnie.
+To aparat drgnął. Oprzyj łokcie o blat albo trzymaj je przy ciele, trzymaj aparat tak jak w [[L1-01-S03|lekcji 1]] i naciśnij spust spokojnie.
 
 **Woda albo zlew są ostre, a koniec kranu nie.**
 Punkt ostrości nie był na kranie. Dotknij ekranu na końcu kranu i sprawdź, czy zielony punkt jest właśnie tam.

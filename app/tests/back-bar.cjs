@@ -55,7 +55,7 @@ const lesson = id => lessons.find(l => l.id === id);
     // Brak nadpisania: kolejny odsyłacz zostawia pierwotne miejsce.
     await go(`lekcja-4/${step4.id}`, step4.title);
     assert.equal(await bar.innerText(), `← Wróć do lekcji 4 · ${help4.title}`);
-    await xref('powiększałaś zdjęcie');
+    await xref('lekcji 2');
     await page.locator('article[data-lesson="L1-02"]').waitFor();
     assert.equal(await bar.innerText(), `← Wróć do lekcji 4 · ${help4.title}`);
     await bar.click();
