@@ -2,6 +2,8 @@
 
 Stan na: 2026-11-22. Dokument roboczy do zaplanowania generowania w Higgsfield. To tylko spis: żadna lekcja ani żaden obrazek nie zostały zmienione. Aktualne statusy materiałów nadal prowadzi `docs/16_ASSET_MANIFEST.md` (D-074); ten plik ich nie zastępuje.
 
+Aktualizacja 17.12.2026: lekcja L1-10 jest gotowa i opublikowana (D-104), jej materiały są w docs/16_ASSET_MANIFEST.md. Liczby w tabeli niżej obejmują lekcje L1-01–L1-09. Nienapisane są teraz L1-11–L1-14.
+
 ## Podsumowanie
 
 | Grupa | Liczba identyfikatorów | Bez pliku |
@@ -191,7 +193,7 @@ Do wymiany przy komercjalizacji wszystkie są ekranami lub rysunkiem aparatu, cz
 
 Stan: zakres zatwierdzony (D-099, brama 1); tekst lekcji jeszcze nie istnieje. Gotowe źródła: `docs/L1-10_ZRODLA_INSTRUKCJA.md`.
 
-Aktualizacja 17.12.2026: tekst lekcji istnieje (`docs/L1-10_ZATRZYMUJE_RUCH_NA_ZDJECIU.md`, D-102). Od 17.12.2026 V01 to para obrazów z Higgsfield (Nano Banana 3), nie zdjęcie z aparatu Ani (D-102). Materiały: `docs/L1-10_KARTA_WIZUALNO_PRODUKCYJNA.md` i `docs/16_ASSET_MANIFEST.md`.
+Aktualizacja 17.12.2026: tekst lekcji istnieje (`docs/L1-10_ZATRZYMUJE_RUCH_NA_ZDJECIU.md`, D-102). Od 17.12.2026 V01 to para obrazów z Higgsfield (Nano Banana 3), nie zdjęcie z aparatu Ani (D-102). Materiały: `docs/L1-10_KARTA_WIZUALNO_PRODUKCYJNA.md` i `docs/16_ASSET_MANIFEST.md`. Lekcja odebrana i opublikowana 17.12.2026 (D-104); zapisy niżej są historyczne.
 
 - **Cel** (`docs/12_PROGRAM_POZIOMU_1.md`): „zobaczyć wpływ czasu naświetlania na poruszający się obiekt.”
 - **Cel** (`docs/09_DECISIONS.md`, D-099): „Ania widzi, że krótki czas zatrzymuje ruch, a dłuższy zostawia smugę.”
@@ -210,6 +212,7 @@ Aktualizacja 17.12.2026: tekst lekcji istnieje (`docs/L1-10_ZATRZYMUJE_RUCH_NA_Z
 - **Temat:** „Zakres: Servo AF, podążanie za osobą, ponowne sprawdzenie twarzy w powiększeniu. Krótki czas i śledzenie ostrości rozwiązują różne problemy; żadne z nich osobno nie gwarantuje wyniku.”
 - **Ćwiczenie:** „w świetle dziennym sfotografuj osobę idącą spokojnie w Twoim kierunku. Zacznij od Tv i 1/500 s z Auto ISO. Porównaj kilka osobnych zdjęć; obsługa serii może być dodatkiem później.”
 - **Czego NIE uczyć:** osobnego zapisu brak. Jedyne zdanie ograniczające: „obsługa serii może być dodatkiem później.”
+- **Materiały (stan 17.12.2026):** próby odtworzenia twarzy Ani z 22.11.2026 (Nano Banana Pro, Soul 2, Face Swap) odrzucone przez właściciela. PROPOZYCJA: jedna próba w Nano Banana 3; w razie niepowodzenia prawdziwe zdjęcie Ani.
 
 ### L1-12 — Fotografuję w domu, gdy jest ciemniej
 
@@ -219,6 +222,7 @@ Aktualizacja 17.12.2026: tekst lekcji istnieje (`docs/L1-10_ZATRZYMUJE_RUCH_NA_Z
 - **Temat:** „Zakres: Auto ISO, możliwa ziarnistość, poruszenie i szukanie światła. Wyższe ISO nie dodaje światła do sceny. Nie tworzymy sztywnej reguły „zawsze najniższe ISO”.”
 - **Ćwiczenie:** „sfotografuj nieruchomy przedmiot głębiej w pokoju i bliżej okna. Zapisz lub odczytaj czas oraz ISO dobrane przez aparat, a następnie porównaj czytelność szczegółów. Nie wymagamy, aby każda para pokazała wyraźne ziarno.”
 - **Czego NIE uczyć:** „Nie tworzymy sztywnej reguły „zawsze najniższe ISO”.” Innego zapisu brak.
+- **Materiały (stan 17.12.2026):** para „kubek przy oknie i kubek głęboko w pokoju” zatwierdzona przez właściciela 22.11.2026; jest w Higgsfield, w projekcie „Canon RP kurs – zapas zdjęć L1-11–L1-13”, jeszcze nie w repozytorium.
 
 ### L1-13 — Rozpoznaję problem i poprawiam jedną rzecz
 
@@ -228,6 +232,19 @@ Aktualizacja 17.12.2026: tekst lekcji istnieje (`docs/L1-10_ZATRZYMUJE_RUCH_NA_Z
 - **Temat:** „Zakres: za ciemno/za jasno; ostre tło zamiast obiektu; możliwe poruszenie aparatu lub ruch obiektu; tło mniej rozmyte, niż planowano. Oddzielamy obserwację od przypuszczalnej przyczyny.”
 - **Ćwiczenie:** „wybierz wcześniejsze zdjęcie, nazwij jeden problem i powtórz ujęcie po jednej celowej zmianie. Korzystaj z odpowiedniej wcześniejszej lekcji.”
 - **Czego NIE uczyć:** „Bez automatycznego resetowania aparatu.” (z wiersza „Źródła”). Innego zapisu brak.
+
+Materiały — PROPOZYCJA z 17.12.2026, czeka na zgodę właściciela. Same przedmioty, bez ludzi. Najpierw dobre zdjęcie, potem z niego wersja z jednym błędem. Model Nano Banana 3, 4K, 2 kredyty za obraz; razem z próbą do L1-11 około 26 kredytów, limit 50.
+
+| Problem | Scena | Wersja z błędem |
+|---|---|---|
+| za ciemno | filiżanka na stole przy oknie | całe zdjęcie ciemne |
+| za jasno | biały talerz z ciastem | biel bez szczegółów |
+| ostre nie to, co trzeba | kwiat w wazonie, z tyłu regał | regał ostry, kwiat nieostry |
+| drgnął aparat | książka i okulary na stole | rozmazane wszystko |
+| poruszył się przedmiot | piłka tocząca się po stole | rozmazana tylko piłka |
+| tło za mało rozmyte | świeca, za nią kuchnia | kuchnia prawie ostra |
+
+Zakres L1-11 i L1-13 nie jest jeszcze zatwierdzony (brama 1); zdjęcia będą zapasem.
 
 ### L1-14 — Moja pierwsza mała sesja
 

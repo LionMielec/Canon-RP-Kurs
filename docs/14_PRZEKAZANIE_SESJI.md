@@ -374,12 +374,12 @@ Kontynuacja w projekcie claude.ai. Claude w czacie czyta całą aktywną dokumen
 - Podgląd lokalny musi działać także po zakończeniu odpowiedzi Mechanika, żeby właściciel mógł zrobić odbiór.
 
 ### Otwarte
-- Sześć par zdjęć do L1-13 i próba zdjęcia idącej Ani do L1-11 w Nano Banana 3 — lista scen i limit kosztu czekają na zgodę właściciela.
+- Sześć par zdjęć do L1-13 i próba zdjęcia idącej Ani do L1-11 w Nano Banana 3 — lista scen i limit kosztu czekają na zgodę właściciela. Lista scen: docs/26_SPIS_OBRAZKOW.md, sekcje L1-11 i L1-13.
 - Zakres L1-11 (brama 1).
 - L1-10 na aparacie: punkty 6, 11 i 12 z listy w docs/L1-10_ZRODLA_INSTRUKCJA.md.
-- Pełne potwierdzenie D-088 na iPhonie: ikona kursu pokazuje lekcję 10 bez ponownego dodawania.
+- D-088: właściciel widzi lekcję 10 na swoim iPhonie (17.12.2026); zostaje sprawdzenie na iPhonie Ani.
 - Audyt źródeł lekcji 1–8.
 - Bez zmian z handoffu 14.11.2026: L1-07–L1-09 na aparacie; etapy 3–4 sprawdzania (L1-04–L1-06) i poprawka po nich; stara wersja L1-01 i L1-02 na ChatGPT Sites; co jeszcze może dać serwer; ewentualne rozszerzenie D-056 na rodzinę; stałe wczytywanie klucza administratora SSH na Macu.
 
 ### Start następnej sesji
-Nowa rozmowa w projekcie claude.ai (D-068). Claude w czacie czyta całą aktywną dokumentację. Następny cel: do decyzji właściciela.
+Nowa rozmowa w projekcie claude.ai (D-068). Claude w czacie czyta całą aktywną dokumentację. Propozycja na start: zgoda na listę scen i zdjęcia do L1-13, zaczynając od pary „za ciemno”; potem zakres L1-11 (brama 1). Decyduje właściciel.

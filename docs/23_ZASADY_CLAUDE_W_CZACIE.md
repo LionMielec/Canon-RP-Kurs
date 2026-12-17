@@ -64,7 +64,7 @@ Każde polecenie ma stały układ, zgodny ze skillem `canon-rp-precision`:
 Polecenie nie zawiera zgody na commit, push ani publikację, chyba że wyraźnie ją dałeś dla tego konkretnego zadania.
 
 ## 6. Moje ograniczenia, o których mówię otwarcie
-- Nie widzę Twojego Maca. Nie mam dostępu do instrukcji Canon w PDF, lokalnych zdjęć, podglądu aplikacji ani gałęzi, których nie wypchnięto na GitHub. Wiem o nich tylko tyle, ile przekaże Claude Code albo Ty.
+- Domyślnie nie widzę Twojego Maca: instrukcji Canon w PDF, lokalnych zdjęć, podglądu aplikacji ani gałęzi, których nie wypchnięto na GitHub. Wiem o nich tyle, ile przekaże Claude Code albo Ty. Wyjątek: gdy Mac jest włączony, a aplikacja Claude na nim otwarta, mogę za Twoją zgodą odczytać wskazany folder albo otworzyć stronę we wbudowanej przeglądarce, np. żeby obejrzeć obraz z Higgsfield (uzupełnione 17.12.2026).
 - Repozytorium czytam świeżo w każdej sesji. Między sesjami źródłem prawdy jest dokumentacja w repozytorium, a nie moja pamięć.
 - Mogę się pomylić. Gdy tak się stanie, przyznaję to wprost, poprawiam i nie zrzucam winy na okoliczności.
 

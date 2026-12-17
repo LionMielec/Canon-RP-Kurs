@@ -187,18 +187,19 @@ Wcześniejsze sekcje są historyczne; role według D-047.
 
 ## OTWARTE PO 01.11.2026
 - [ ] Audyt tylko do odczytu: porównanie każdej informacji z lekcji 1–8 z zapisanymi źródłami (prośba właściciela z 01.11.2026) — kiedy właściciel zdecyduje.
-- [ ] Pełne potwierdzenie D-088: ikona kursu na iPhonie pokazuje lekcję 9 bez ponownego dodawania.
+- [x] Pełne potwierdzenie D-088: ikona kursu na iPhonie pokazuje lekcję 9 bez ponownego dodawania. — 17.12.2026: po publikacji właściciel widzi lekcję 10 na swoim iPhonie
 - [x] iPhone Ani: Tailscale, przyjęcie zaproszenia (wygasa około 16.11.2026), VPN On Demand, ikona; test na iPhonie 17 Pro Max. — D-100, 14.11.2026
 - [ ] L1-09 do sprawdzenia na aparacie: lista w docs/L1-09_ZRODLA_INSTRUKCJA.md.
 - [ ] Bez zmian: L1-07 i L1-08 na aparacie; etapy 3–4 sprawdzania (L1-04–L1-06) i poprawka po nich; stara wersja L1-01 i L1-02 na ChatGPT Sites; co jeszcze może dać serwer; ewentualne rozszerzenie D-056 na rodzinę; stałe wczytywanie klucza administratora SSH na Macu.
 
 ## OTWARTE PO 14.11.2026
 - [x] L1-10: sesja zdjęciowa V01 przy kranie (dzień, światło z okna, lampa wyłączona), potem odpowiedzi właściciela na pytania tak/nie i dalsza praca nad lekcją. — sesja 15.11.2026; V01 ostatecznie z Higgsfield (D-102)
-- [ ] Pełne potwierdzenie D-088 na iPhonie Ani — przy wgraniu L1-10.
+- [ ] Pełne potwierdzenie D-088 na iPhonie Ani — przy wgraniu L1-10. Lekcja 10 wgrana 17.12.2026; do sprawdzenia na telefonie Ani.
 
 ## OTWARTE PO 17.12.2026
-- [x] L1-10: odbiór w aplikacji (brama 3) — gałąź wip/l1-10; wycinki V01, V02, V03, V04 i V05 czekają na akceptację. — D-104, 17.12.2026
+- [x] L1-10: odbiór w aplikacji (brama 3) — gałąź wip/l1-10; wycinki V01, V02, V03, V04 i V05 zaakceptowane. — D-104, 17.12.2026
 - [ ] L1-10 na aparacie: punkt 6 (jasność przy 1/500), 11 (pasy przy świetle lampy) i 12 ([C.Fn I-6]) z listy w docs/L1-10_ZRODLA_INSTRUKCJA.md.
 - [ ] L1-10: link do L1-11 w zakończeniu („w następnej lekcji”), gdy L1-11 powstanie (D-103).
-- [ ] L1-13: sześć par zdjęć.
-- [ ] L1-11: próba zdjęcia w Nano Banana 3.
+- [ ] L1-13: sześć par zdjęć w Nano Banana 3 — propozycja scen w docs/26_SPIS_OBRAZKOW.md; czeka na zgodę właściciela na listę i limit 50 kredytów (razem z próbą do L1-11).
+- [ ] L1-11: jedna próba zdjęcia idącej Ani w Nano Banana 3; jeśli twarz nie będzie jej, do lekcji idzie prawdziwe zdjęcie Ani.
+- [ ] Adres e-mail autora widoczny przy commitach w publicznym repozytorium — decyzja właściciela, czy ukryć przy kolejnych zmianach (niepilne).
