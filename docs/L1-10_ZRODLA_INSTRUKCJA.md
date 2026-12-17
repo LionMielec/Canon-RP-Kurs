@@ -212,3 +212,20 @@ Zmniejszone kopie do oglądania tylko w folderze tymczasowym poza projektem. Na 
 10. Czy obiektyw Ani ma przełącznik IS (stabilizator)? (punkt e)
 11. Czy przy lampie w kuchni na zdjęciu 1/500 widać pasy nierównej jasności? (sekcja o migotaniu)
 12. Czy [C.Fn I-6: Bezpieczne przesuwanie ekspozycji] jest wyłączone? (punkt d; tylko dla właściciela)
+
+## Wyniki sprawdzenia na aparacie Ani — 15.11.2026
+
+1. ISO na AUTO: tak. [Autom. zakres] = 100–3200; nic nie zmieniano.
+2. Po obrocie z Av o jedno położenie w lewym górnym rogu widać „Tv”: tak.
+3. Główne pokrętło zmienia czas, obrót w prawo skraca (1/125 → 1/160): tak.
+4. 1/60 i 1/500 da się ustawić: tak. [C.Fn I-1] nie sprawdzano w menu.
+5. Miganie przy 1/500: raz F1.8 świeciło spokojnie, raz migało; po odsłonięciu okna przestało.
+6. Jasność przy 1/500: częściowo. Oba zdjęcia 1/500 mają ISO 1600. Pierwsze (IMG_1957) wyszło wyraźnie ciemniejsze; miało inny kadr, przyczyna nieustalona.
+7. Punkt ostrości na końcu kranu robi się zielony: tak. Na zdjęciu IMG_1960 ostrość trafiła jednak w dno zlewu.
+8. Różnica 1/60 i 1/500: widoczna, ale słaba, bo strumień był za gruby i nie rozpadał się na krople (IMG_1960 i IMG_1961).
+9. Przy 1/60 z łokciami na blacie koniec kranu jest ostry (IMG_1961): tak.
+10. Przełącznik IS na obiektywie: nie ma; jest CONTROL / FOCUS.
+11. Pasy przy świetle lampy: NIESPRAWDZONE.
+12. [C.Fn I-6]: NIESPRAWDZONE.
+
+Dodatkowo: liczba przy F pokazuje się dopiero po naciśnięciu spustu do połowy. Włączone było robienie zdjęć dotknięciem ekranu i przeszkadzało w ustawianiu ostrości; jest o tym punkt w pomocy lekcji.

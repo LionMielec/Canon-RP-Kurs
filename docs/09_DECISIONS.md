@@ -1123,3 +1123,24 @@ Zatwierdzone 15.11.2026. Zaostrza zasadę Z-3 (docs/23, nakaz 2).
 - Od teraz: całkowity zakaz opierania się na domysłach. Claude w czacie potwierdza w źródle każdy krok, zanim poda go właścicielowi — przy aparacie w instrukcji Canon EOS RP, przy innych urządzeniach i programach na oficjalnej stronie producenta, przy stanie projektu w repozytorium. Gdy źródła nie ma, mówi to wprost i najpierw sprawdza; kroku nie podaje.
 
 Zasada: **żadnych domysłów — każdy krok ze źródła.**
+
+## D-102 — L1-10: tekst i materiały zatwierdzone (brama 2), V01 z Higgsfield
+Tekst zatwierdzony 19.11.2026, para zdjęć V01 zatwierdzona 17.12.2026. Realizuje D-099; zmienia plan, że V01 będzie zdjęciem z aparatu Ani.
+
+- Pełna treść w docs/L1-10_ZATRZYMUJE_RUCH_NA_ZDJECIU.md.
+- V01: para obrazów z Higgsfield (Nano Banana 3) zamiast zdjęć właściciela z 15.11.2026. Powód: na zdjęciach z 15.11 zmieniało się miejsce aparatu, koniec kranu przy 1/500 był nieostry, a różnica w wodzie słabo widoczna.
+- Warunki D-050: para pokazuje scenę, nie sprzęt Ani; obraz 1/60 powstał z obrazu 1/500 i zmienia się tylko woda; zachowanie wody porównane ze zdjęciami właściciela z 15.11 i źródłami Canon.
+- Na prawdziwym zdjęciu przy 1/500 krople mogą być mniej idealne niż na obrazie.
+- „Wylewka” zastąpiona przez „koniec kranu”.
+- Nowe nazwy w słowniku: Tv, czas, czas naświetlania, koniec kranu.
+
+Zasada: **para zmienia tylko jedno — czas.**
+
+## D-103 — Odsyłacze w lekcjach 4, 7, 8 i 9 uzupełnione
+17.12.2026. Realizuje D-060 i D-072.
+
+- Odwołania „lekcja N” i „następna lekcja”, które nie były linkami, są linkami.
+- L1-07, pomoc: „O czasie będzie osobna lekcja” zmienione na odsyłacz do lekcji 10.
+- L1-10: „w następnej lekcji” bez linku do czasu powstania L1-11.
+
+Zasada: **nowa lekcja domyka odsyłacze w starszych.**

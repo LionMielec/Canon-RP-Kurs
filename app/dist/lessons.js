@@ -839,7 +839,7 @@ window.CANON_LESSONS = [
             "text": "1. **Dotknij ekranu** w miejscu, gdzie jest przedmiot, który ma być ostry.\n   → Punkt ostrości przesuwa się w to miejsce.\n\nW Twoim aparacie dotknięcie ekranu nie robi zdjęcia — tylko wskazuje miejsce."
           },
           {
-            "text": "Wolisz przyciski? Naciśnij **przycisk lupy** — ten sam, którym w lekcji 2 [[L1-02-S04|powiększałaś zdjęcie]] — i przesuwaj punkt ostrości przyciskami tylnego wybieraka. Gdy jest na przedmiocie, naciśnij **Q/SET**."
+            "text": "Wolisz przyciski? Naciśnij **przycisk lupy** — ten sam, którym w [[L1-02-S04|lekcji 2]] powiększałaś zdjęcie — i przesuwaj punkt ostrości przyciskami tylnego wybieraka. Gdy jest na przedmiocie, naciśnij **Q/SET**."
           },
           {
             "asset": "L1-04-V06",
@@ -954,7 +954,7 @@ window.CANON_LESSONS = [
     "summary": [
       {
         "title": "Na koniec lekcji",
-        "body": "- Ustaw punkt ostrości z powrotem na środku: przycisk lupy, potem przycisk kosza.\n- Zostaw aparat w trybie **P** — w następnej lekcji też z niego korzystamy."
+        "body": "- Ustaw punkt ostrości z powrotem na środku: przycisk lupy, potem przycisk kosza.\n- Zostaw aparat w trybie **P** — w [[L1-05|następnej lekcji]] też z niego korzystamy."
       },
       {
         "title": "Kiedy lekcja jest ukończona?",
@@ -1963,7 +1963,7 @@ window.CANON_LESSONS = [
         "id": "L1-07-S03",
         "title": "Sprawdź punkt ostrości",
         "mediaPlacement": "after",
-        "body": "Spójrz na ekran. Na środku powinien być jeden mały kwadrat — Twój punkt ostrości z lekcji 4.\n\nJeśli widzisz coś innego, ustaw go jeszcze raz, tak jak w kroku [[L1-04-S04|Ustaw jeden punkt ostrości]]."
+        "body": "Spójrz na ekran. Na środku powinien być jeden mały kwadrat — Twój punkt ostrości z [[L1-04|lekcji 4]].\n\nJeśli widzisz coś innego, ustaw go jeszcze raz, tak jak w kroku [[L1-04-S04|Ustaw jeden punkt ostrości]]."
       },
       {
         "id": "L1-07-S04",
@@ -2015,7 +2015,7 @@ window.CANON_LESSONS = [
       "title": "Jeśli coś nie działa",
       "blocks": [
         {
-          "text": "**Tło na obu zdjęciach wygląda prawie tak samo.**  \nTło jest pewnie za blisko przedmiotu. Ustaw przedmiot tak, żeby tło było dalej, i spróbuj jeszcze raz. Im dalej tło za przedmiotem, tym bardziej się rozmywa.\n\n**Całe zdjęcie jest rozmazane, także przedmiot.**  \nTo poruszenie. Przejdź w jaśniejsze miejsce, trzymaj aparat tak jak w [[L1-01-S03|lekcji 1]] i naciśnij spust spokojnie. O czasie będzie osobna lekcja.\n\n**Obracam pokrętło, a zmienia się jasność, nie liczba przy F.**  \nTo pokrętło przy LOCK — zmienia jasność, jak w lekcji 5. Liczbę przy F zmienia główne pokrętło, przy spuście. Wróć znacznikiem do 0."
+          "text": "**Tło na obu zdjęciach wygląda prawie tak samo.**  \nTło jest pewnie za blisko przedmiotu. Ustaw przedmiot tak, żeby tło było dalej, i spróbuj jeszcze raz. Im dalej tło za przedmiotem, tym bardziej się rozmywa.\n\n**Całe zdjęcie jest rozmazane, także przedmiot.**  \nTo poruszenie. Przejdź w jaśniejsze miejsce, trzymaj aparat tak jak w [[L1-01-S03|lekcji 1]] i naciśnij spust spokojnie. O czasie opowiada [[L1-10|lekcja 10]].\n\n**Obracam pokrętło, a zmienia się jasność, nie liczba przy F.**  \nTo pokrętło przy LOCK — zmienia jasność, jak w [[L1-05|lekcji 5]]. Liczbę przy F zmienia główne pokrętło, przy spuście. Wróć znacznikiem do 0."
         },
         {
           "asset": "L1-05-V02",
@@ -2036,7 +2036,7 @@ window.CANON_LESSONS = [
     "summary": [
       {
         "title": "Na koniec lekcji",
-        "body": "- Sprawdź, że znacznik stoi przy 0.\n- Zostaw aparat w trybie **Av** — w następnej lekcji też z niego korzystamy."
+        "body": "- Sprawdź, że znacznik stoi przy 0.\n- Zostaw aparat w trybie **Av** — w [[L1-08|następnej lekcji]] też z niego korzystamy."
       },
       {
         "title": "Kiedy lekcja jest ukończona?",
@@ -2209,7 +2209,7 @@ window.CANON_LESSONS = [
     "duration": "Około 15 minut",
     "intro": {
       "title": "Cel lekcji",
-      "body": "Po tej lekcji:\n- zobaczysz, że to samo ustawienie co w lekcji 7 może sprawić, że ostrych jest kilka rzeczy naraz,\n- ustawisz większą liczbę przy F głównym pokrętłem,\n- zrobisz trzy zdjęcia tego samego kadru i wybierzesz to, na którym potrzebne rzeczy są czytelne.\n\nGłówny nawyk:\n\n**gdy chcę, żeby ostrych było kilka rzeczy, ustawiam większą liczbę przy F.**\n\n**Punkt startowy**\n\nAparat jest w trybie **Av**, a znacznik na skali jasności stoi przy **0** — tak jak po [[L1-07|poprzedniej lekcji]].\n\nPrzygotuj trzy nieruchome przedmioty z napisem albo wyraźnym wzorem, na przykład dwa kubki i książkę. Postaw je na stole jeden za drugim, co około 20 cm. Każdy przesuń trochę w bok, żeby z Twojego miejsca było widać wszystkie trzy.\n\nĆwicz w dzień, blisko okna."
+      "body": "Po tej lekcji:\n- zobaczysz, że to samo ustawienie co w [[L1-07|lekcji 7]] może sprawić, że ostrych jest kilka rzeczy naraz,\n- ustawisz większą liczbę przy F głównym pokrętłem,\n- zrobisz trzy zdjęcia tego samego kadru i wybierzesz to, na którym potrzebne rzeczy są czytelne.\n\nGłówny nawyk:\n\n**gdy chcę, żeby ostrych było kilka rzeczy, ustawiam większą liczbę przy F.**\n\n**Punkt startowy**\n\nAparat jest w trybie **Av**, a znacznik na skali jasności stoi przy **0** — tak jak po [[L1-07|poprzedniej lekcji]].\n\nPrzygotuj trzy nieruchome przedmioty z napisem albo wyraźnym wzorem, na przykład dwa kubki i książkę. Postaw je na stole jeden za drugim, co około 20 cm. Każdy przesuń trochę w bok, żeby z Twojego miejsca było widać wszystkie trzy.\n\nĆwicz w dzień, blisko okna."
     },
     "steps": [
       {
@@ -2222,7 +2222,7 @@ window.CANON_LESSONS = [
         "id": "L1-08-S02",
         "title": "Sprawdź, czy aparat jest gotowy",
         "mediaPlacement": "after",
-        "body": "Przy kresce na pokrętle trybów powinno stać **Av**. Na ekranie powinien być jeden punkt ostrości, jak w lekcji 4.\n\nJeśli widzisz coś innego, ustaw go jeszcze raz, tak jak w kroku [[L1-04-S04|Ustaw jeden punkt ostrości]]."
+        "body": "Przy kresce na pokrętle trybów powinno stać **Av**. Na ekranie powinien być jeden punkt ostrości, jak w [[L1-04|lekcji 4]].\n\nJeśli widzisz coś innego, ustaw go jeszcze raz, tak jak w kroku [[L1-04-S04|Ustaw jeden punkt ostrości]]."
       },
       {
         "id": "L1-08-S03",
@@ -2309,7 +2309,7 @@ window.CANON_LESSONS = [
     "summary": [
       {
         "title": "Na koniec lekcji",
-        "body": "- Sprawdź, że znacznik stoi przy 0.\n- Zostaw aparat w trybie **Av** — w następnej lekcji też z niego korzystamy."
+        "body": "- Sprawdź, że znacznik stoi przy 0.\n- Zostaw aparat w trybie **Av** — w [[L1-09|następnej lekcji]] też z niego korzystamy."
       },
       {
         "title": "Kiedy lekcja jest ukończona?",
@@ -2486,7 +2486,7 @@ window.CANON_LESSONS = [
         "id": "L1-09-S01",
         "title": "Najpierw zobacz, o co chodzi",
         "mediaPlacement": "after",
-        "body": "Kurs pokazuje portret kobiety przy oknie. Światło pada z boku, więc jedna strona twarzy jest jaśniejsza. Tło jest miękkie i nie odciąga uwagi. Oko bliższe aparatowi jest ostre — w powiększeniu widać pojedyncze rzęsy.\n\nDo tego zdjęcia nie potrzeba niczego nowego. Światło z boku znasz z lekcji 6, rozmyte tło z lekcji 7, punkt ostrości z lekcji 4. Nowe jest tylko jedno: **gdzie postawić punkt ostrości.**\n\nTło może być miękkie jak kocyk. Oczy na portrecie wolimy jednak wyraźne."
+        "body": "Kurs pokazuje portret kobiety przy oknie. Światło pada z boku, więc jedna strona twarzy jest jaśniejsza. Tło jest miękkie i nie odciąga uwagi. Oko bliższe aparatowi jest ostre — w powiększeniu widać pojedyncze rzęsy.\n\nDo tego zdjęcia nie potrzeba niczego nowego. Światło z boku znasz z [[L1-06-S03|lekcji 6]], rozmyte tło z [[L1-07|lekcji 7]], punkt ostrości z [[L1-04|lekcji 4]]. Nowe jest tylko jedno: **gdzie postawić punkt ostrości.**\n\nTło może być miękkie jak kocyk. Oczy na portrecie wolimy jednak wyraźne."
       },
       {
         "id": "L1-09-S02",
@@ -2494,7 +2494,7 @@ window.CANON_LESSONS = [
         "mediaPlacement": "after",
         "blocks": [
           {
-            "text": "1. Ustaw krzesło tak, żeby okno było z boku osoby — jak [[L1-06-S03|światło z boku]] w lekcji 6.\n   → Jedna strona twarzy jest jaśniejsza, druga w delikatnym cieniu."
+            "text": "1. Ustaw krzesło tak, żeby okno było z boku osoby — jak światło z boku w [[L1-06-S03|lekcji 6]].\n   → Jedna strona twarzy jest jaśniejsza, druga w delikatnym cieniu."
           },
           {
             "asset": "L1-06-V02",
@@ -2778,6 +2778,393 @@ window.CANON_LESSONS = [
                 "kind": "halo"
               }
             ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "code": "L1-10",
+    "title": "Zatrzymuję ruch na zdjęciu",
+    "category": "Radzę sobie z ruchem",
+    "duration": "Około 15 minut",
+    "intro": {
+      "title": "Cel lekcji",
+      "body": "Po tej lekcji:\n- zobaczysz, że jedno ustawienie decyduje, czy poruszająca się woda wyjdzie gładką smugą, czy zatrzymanymi kroplami,\n- przestawisz aparat z Av na tryb Tv,\n- zmienisz czas głównym pokrętłem,\n- odróżnisz zdjęcie poruszone od zdjęcia, na którym rusza się tylko przedmiot.\n\nGłówny nawyk:\n\n**gdy chcę zatrzymać ruch, ustawiam krótki czas.**\n\n**Punkt startowy**\n\nAparat jest w trybie **Av**, znacznik na skali jasności stoi przy **0**, a na ekranie jest jeden punkt ostrości — tak jak po [[L1-09|poprzedniej lekcji]].\n\nĆwiczysz w kuchni, przy zlewie. Potrzebny jest kran, z którego może lecieć cienki strumień wody.\n\nĆwicz w dzień, przy świetle z okna."
+    },
+    "steps": [
+      {
+        "id": "L1-10-S01",
+        "title": "Najpierw zobacz, o co chodzi",
+        "mediaPlacement": "after",
+        "body": "Kurs pokazuje dwa zdjęcia tego samego strumienia wody z kranu. Aparat stał w tym samym miejscu. Zmieniło się tylko jedno ustawienie.\n\nNa pierwszym zdjęciu woda jest gładką, mleczną smugą. Na drugim widać, że strumień składa się z kropel — jakby ktoś go zatrzymał w powietrzu.\n\n**To ustawienie poznasz w tej lekcji.**"
+      },
+      {
+        "id": "L1-10-S02",
+        "title": "Przestaw pokrętło na Tv",
+        "mediaPlacement": "after",
+        "body": "W trybie Av wybierasz liczbę przy F, a resztę dobiera aparat. Teraz będzie odwrotnie: Ty wybierasz, jak długo aparat „patrzy” na scenę, a aparat dopasowuje resztę. Do tego służy tryb **Tv**.\n\nNa górze aparatu jest pokrętło trybów — teraz stoi na Av. Obróć je o **jedno położenie** w stronę P, aż przy kresce będzie **Tv**. To ten napis, który w [[L1-07-S02|lekcji 7]] mijałaś po drodze."
+      },
+      {
+        "id": "L1-10-S03",
+        "title": "Znajdź czas na dole ekranu",
+        "mediaPlacement": "after",
+        "body": "Spójrz na dół ekranu, po lewej. Jest tam ułamek, na przykład **1/125**. To **czas** — jak długo aparat zbiera światło do jednego zdjęcia. 1/125 to jedna sto dwudziesta piąta sekundy."
+      },
+      {
+        "id": "L1-10-S04",
+        "title": "Zmień czas głównym pokrętłem",
+        "mediaPlacement": "after",
+        "blocks": [
+          {
+            "text": "1. Obróć **główne pokrętło** — to samo, którym w [[L1-07-S05|lekcji 7]] zmieniałaś liczbę przy F — o jeden ząbek w prawo.\n   → Liczba pod kreską rośnie, na przykład z 1/125 na 1/160. Czas jest **krótszy**."
+          },
+          {
+            "asset": "L1-02-V04",
+            "frame": 0
+          },
+          {
+            "text": "2. Obróć w lewo.\n   → Liczba pod kreską maleje. Czas jest **dłuższy**.\n3. Obracaj w lewo, aż zobaczysz **1/60**.\n\nLiczbę przy F aparat dobiera teraz sam. Zobaczysz ją, gdy naciśniesz spust do połowy."
+          },
+          {
+            "asset": "L1-07-V03",
+            "frame": 0
+          }
+        ]
+      },
+      {
+        "id": "L1-10-S05",
+        "title": "Krótki czas zatrzymuje ruch",
+        "mediaPlacement": "after",
+        "blocks": [
+          {
+            "text": "- **krótki czas** (np. 1/500) — woda zatrzymana, widać krople,\n- **dłuższy czas** (np. 1/60) — woda zdąży się przesunąć, zostaje gładka smuga.\n\nTo, co zmieniasz, fotografowie nazywają **czasem naświetlania**. Wystarczy, że pamiętasz: krótki czas — zatrzymany ruch.\n\nGdy coś na zdjęciu jest rozmazane, popatrz na całość:\n- **rozmazana tylko woda**, a kran i zlew ostre — to ruch wody. Tak ma być przy dłuższym czasie.\n- **rozmazane całe zdjęcie**, także kran — to aparat drgnął w Twoich rękach. Pomaga krótszy czas i pewne trzymanie aparatu.\n\nO jasność nie musisz się martwić. Przy krótszym czasie aparat sam dopasowuje resztę ustawień, żeby zdjęcie nie wyszło ciemniejsze. Gdy światła jest za mało, da Ci znać: liczba przy F zacznie migać. Wtedy przejdź w jaśniejsze miejsce."
+          },
+          {
+            "asset": "L1-10-V05",
+            "frame": 0
+          },
+          {
+            "text": "Umiesz już ustawić Tv, zmienić czas i wiesz, czego szukać na zdjęciu.\n\n**Teraz przejdźmy do ćwiczenia.**"
+          },
+          {
+            "asset": "L1-10-V04"
+          }
+        ]
+      }
+    ],
+    "exercise": {
+      "title": "Ten sam strumień, dwa czasy",
+      "blocks": [
+        {
+          "text": "Kran jest cierpliwym modelem: woda leci zawsze tak samo i nie prosi o przerwę.\n\n**Przygotuj miejsce**\n\n1. Odkręć kran, a potem przykręcaj go powoli, aż strumień będzie cienki i na dole zacznie się rozpadać na krople.\n2. Stań około metra od kranu, z dala od wody. Ręce i aparat muszą być suche.\n3. Ustaw aparat poziomo: w kadrze koniec kranu, cały strumień i kawałek zlewu.\n4. Oprzyj łokcie o blat. Między zdjęciami nie zmieniaj miejsca.\n\n**Zdjęcie 1 — 1/60**\n\n1. Sprawdź, że na dole ekranu jest 1/60.\n2. Dotknij ekranu na **końcu kranu** — tam, skąd wylatuje woda. Nie na wodzie: kran stoi w miejscu, więc aparatowi łatwiej na nim ustawić ostrość, a woda leci tuż obok, w tej samej odległości.\n3. Naciśnij spust do połowy. Punkt ostrości na końcu kranu robi się **zielony**. Spokojnie dociśnij spust do końca."
+        },
+        {
+          "asset": "L1-04-V08",
+          "frame": 0
+        },
+        {
+          "text": "**Zdjęcie 2 — 1/500**\n\n1. Nie ruszaj się. Obracaj główne pokrętło w prawo, aż zobaczysz **1/500**.\n2. Naciśnij spust do połowy na końcu kranu. Punkt jest zielony, a liczba przy F nie miga. Zrób zdjęcie.\n\n**Porównaj**\n\nNaciśnij **przycisk odtwarzania** i obejrzyj oba zdjęcia jedno po drugim. Patrz na dół strumienia."
+        },
+        {
+          "asset": "L1-02-V03",
+          "frame": 0
+        },
+        {
+          "text": "Sprawdź:\n- Na którym zdjęciu widać krople, a na którym gładką smugę?\n- Czy koniec kranu jest ostry na obu? W razie wątpliwości powiększ go, tak jak w [[L1-02|lekcji 2]].\n\nDokończ zdanie:\n\n**„Krople widać na zdjęciu z czasem …, bo…”**"
+        }
+      ]
+    },
+    "help": {
+      "id": "L1-10-POMOC",
+      "title": "Jeśli coś nie działa",
+      "blocks": [
+        {
+          "text": "**Na obu zdjęciach woda wygląda prawie tak samo.**  \nStrumień jest za gruby i za gładki. Przykręć kran, aż strumień zrobi się cienki i na dole zacznie się rozpadać na krople. Zrób oba zdjęcia jeszcze raz.\n\n**Całe zdjęcie jest rozmazane, także kran.**  \nTo aparat drgnął. Oprzyj łokcie o blat, trzymaj aparat tak jak w [[L1-01-S03|lekcji 1]] i naciśnij spust spokojnie.\n\n**Woda albo zlew są ostre, a koniec kranu nie.**  \nPunkt ostrości nie był na kranie. Dotknij ekranu na końcu kranu i sprawdź, czy zielony punkt jest właśnie tam.\n\n**Na dole ekranu miga liczba przy F.**  \nJest za ciemno na tak krótki czas. Odsłoń okno do końca albo poczekaj, aż za oknem się rozjaśni."
+        },
+        {
+          "asset": "L1-10-V05",
+          "frame": 0
+        },
+        {
+          "text": "**Nie widzę liczby przy F.**  \nNaciśnij spust do połowy — wtedy się pokaże.\n\n**Obracam pokrętło, a zmienia się jasność, nie czas.**  \nTo pokrętło przy LOCK — zmienia jasność, jak w [[L1-05|lekcji 5]]. Czas zmienia główne pokrętło, przy spuście. Wróć znacznikiem do 0."
+        },
+        {
+          "asset": "L1-05-V02",
+          "frame": 0
+        },
+        {
+          "text": "**Dotknęłam ekranu i aparat od razu zrobił zdjęcie.**  \nWłączyło się robienie zdjęć dotknięciem ekranu. Spójrz w lewy dolny róg ekranu — jest tam mała ikona, taka jak na rysunku poniżej. Dotknij jej raz. Od teraz dotknięcie ekranu znów tylko pokazuje aparatowi, co ma być ostre."
+        },
+        {
+          "asset": "L1-04-V09",
+          "frame": 0
+        },
+        {
+          "text": "**Na aparat spadła kropla wody.**  \nZetrzyj ją od razu suchą, czystą szmatką."
+        }
+      ]
+    },
+    "summary": [
+      {
+        "title": "Na koniec lekcji",
+        "body": "- Zakręć wodę.\n- Sprawdź, że znacznik stoi przy 0.\n- Zostaw aparat w trybie **Tv** — w następnej lekcji też się przyda."
+      },
+      {
+        "title": "Kiedy lekcja jest ukończona?",
+        "body": "Lekcja jest ukończona, jeżeli potrafisz:\n- przestawić aparat na Tv i ustawić 1/60 oraz 1/500,\n- zrobić dwa zdjęcia tego samego strumienia z jednego miejsca,\n- wskazać zdjęcie z zatrzymanymi kroplami,\n- powiedzieć, czy na zdjęciu rozmazała się tylko woda, czy całe zdjęcie."
+      },
+      {
+        "title": "Co zapamiętać",
+        "body": "**Krótki czas — zatrzymany ruch.**"
+      }
+    ],
+    "assets": [
+      {
+        "id": "L1-10-V01",
+        "step": "L1-10-S01",
+        "title": "Ten sam strumień przy 1/60 i 1/500",
+        "note": "Higgsfield, Nano Banana 3 (D-102); wycinki dołu strumienia z tych samych obrazów, z identycznego miejsca. Pliki ze skryptu production/l1-10/prepare_l1_10_v01.sh.",
+        "frames": [
+          {
+            "target": "./assets/lessons/l1-10/l1-10-v01-160.jpg",
+            "title": "1/60",
+            "width": 1200,
+            "height": 800,
+            "alt": "Cienki strumień wody z kranu nad zlewem: woda jest gładką, jednolitą smugą"
+          },
+          {
+            "target": "./assets/lessons/l1-10/l1-10-v01-160-dol.jpg",
+            "title": "1/60 — dół strumienia w powiększeniu",
+            "width": 1200,
+            "height": 800,
+            "alt": "Powiększony dół tego samego strumienia: gładka smuga, nie widać kropel"
+          },
+          {
+            "target": "./assets/lessons/l1-10/l1-10-v01-1500.jpg",
+            "title": "1/500",
+            "width": 1200,
+            "height": 800,
+            "alt": "Ten sam kran i zlew; strumień rozpada się na krople zatrzymane w powietrzu"
+          },
+          {
+            "target": "./assets/lessons/l1-10/l1-10-v01-1500-dol.jpg",
+            "title": "1/500 — dół strumienia w powiększeniu",
+            "width": 1200,
+            "height": 800,
+            "alt": "Powiększony dół tego samego strumienia: kilka okrągłych kropel zatrzymanych w powietrzu"
+          }
+        ]
+      },
+      {
+        "id": "L1-10-V02",
+        "step": "L1-10-S02",
+        "title": "Pokrętło trybów — Tv",
+        "note": "Ten sam wycinek co L1-07-V02; oznaczenie Tv rysuje aplikacja (D-102).",
+        "source": "fbe2fd62-e8ab-465b-b340-b6d0b4458622.jpg",
+        "frames": [
+          {
+            "target": "./assets/lessons/l1-10/l1-10-v02-pokretlo-tv.jpg",
+            "title": "Pokrętło trybów — Tv",
+            "width": 620,
+            "height": 620,
+            "alt": "Pokrętło trybów na górze aparatu z zaznaczonym napisem Tv, między P i Av",
+            "markers": [
+              {
+                "x": 49.2,
+                "y": 32.8,
+                "width": 8.5,
+                "height": 11,
+                "kind": "halo"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "L1-10-V03",
+        "step": "L1-10-S03",
+        "title": "Czas na dole ekranu",
+        "note": "Rysunek z instrukcji Canon (D-056); plik lokalny, do podmiany. Bez pliku aplikacja pokazuje jawne miejsce na brakujący materiał.",
+        "localOnly": true,
+        "frames": [
+          {
+            "target": "./assets/lessons/l1-10/l1-10-v03-czas-canon.png",
+            "title": "Czas na dole ekranu",
+            "width": 1365,
+            "height": 146,
+            "alt": "Dolny pasek ekranu: po lewej zaznaczony czas 1/125, obok F4.0 i skala jasności",
+            "markers": [
+              {
+                "x": 19.2,
+                "y": 51.5,
+                "width": 18,
+                "height": 66,
+                "kind": "halo"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "L1-10-V04",
+        "step": "L1-10-S05",
+        "title": "Karta przed ćwiczeniem",
+        "target": "komponent aplikacji",
+        "kind": "card",
+        "body": "**1/60 → 1/500 → porównaj dół strumienia**"
+      },
+      {
+        "id": "L1-10-V05",
+        "step": "L1-10-S05",
+        "title": "Migająca liczba przy F — za ciemno",
+        "note": "Rysunek z instrukcji Canon (D-056); plik lokalny, do podmiany. Także w pomocy. Bez pliku aplikacja pokazuje jawne miejsce na brakujący materiał.",
+        "localOnly": true,
+        "frames": [
+          {
+            "target": "./assets/lessons/l1-10/l1-10-v05-miga-f-canon.png",
+            "title": "Migająca liczba przy F — za ciemno",
+            "width": 773,
+            "height": 300,
+            "alt": "Dolny pasek ekranu: czas 1/500 i zaznaczona migająca liczba F4.0",
+            "markers": [
+              {
+                "x": 73.7,
+                "y": 50.5,
+                "width": 28,
+                "height": 38,
+                "kind": "halo"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "L1-02-V04",
+        "step": "L1-10-S04",
+        "title": "Główne pokrętło",
+        "note": "Ten sam plik i oznaczenie co L1-02-V04 (drugi kadr).",
+        "source": "fbe2fd62-e8ab-465b-b340-b6d0b4458622.jpg",
+        "frames": [
+          {
+            "target": "./assets/lessons/l1-02/l1-02-main-dial.jpg",
+            "title": "Główne pokrętło — obróć",
+            "width": 450,
+            "height": 370,
+            "markers": [
+              {
+                "x": 61.0,
+                "y": 62.5,
+                "width": 48,
+                "height": 23,
+                "kind": "halo"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "L1-07-V03",
+        "step": "L1-10-S04",
+        "title": "Liczba przy F i skala jasności",
+        "note": "Ten sam plik co L1-07-V03. Rysunek z instrukcji Canon (D-056); plik lokalny, do podmiany. Bez pliku aplikacja pokazuje jawne miejsce na brakujący materiał.",
+        "localOnly": true,
+        "frames": [
+          {
+            "target": "./assets/lessons/l1-07/l1-07-v03-liczba-f-canon.png",
+            "title": "Liczba przy F i skala jasności",
+            "width": 1365,
+            "height": 173,
+            "alt": "Dolny pasek ekranu: liczba F5.6 i obok skala jasności"
+          }
+        ]
+      },
+      {
+        "id": "L1-04-V08",
+        "step": "L1-10-CWICZENIE",
+        "title": "Zielony punkt ostrości — ostrość ustawiona",
+        "note": "Ten sam plik co L1-04-V08. Rysunek z instrukcji Canon (D-056); plik lokalny, do podmiany. Bez pliku aplikacja pokazuje jawne miejsce na brakujący materiał.",
+        "localOnly": true,
+        "frames": [
+          {
+            "target": "./assets/lessons/l1-04/l1-04-v08-zielony-punkt-canon.png",
+            "title": "Zielony punkt ostrości — ostrość ustawiona",
+            "width": 1298,
+            "height": 866,
+            "alt": "Ekran aparatu z zielonym punktem ostrości na przedmiocie"
+          }
+        ]
+      },
+      {
+        "id": "L1-02-V03",
+        "step": "L1-10-CWICZENIE",
+        "title": "Przycisk odtwarzania",
+        "note": "Ten sam plik i oznaczenie co L1-02-V03 (pierwszy kadr).",
+        "source": "57652b89-ae48-4cd1-b998-e883aee8aa1f.jpg",
+        "frames": [
+          {
+            "target": "./assets/lessons/l1-02/l1-02-v03-playback-button.jpg",
+            "title": "Przycisk odtwarzania — naciśnij",
+            "width": 500,
+            "height": 500,
+            "markers": [
+              {
+                "x": 47.0,
+                "y": 80.5,
+                "width": 16,
+                "height": 17,
+                "kind": "halo"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "L1-05-V02",
+        "step": "L1-10-POMOC",
+        "title": "Pokrętło przy LOCK i przełącznik LOCK",
+        "note": "Ten sam plik i oznaczenie co L1-05-V02.",
+        "source": "fbe2fd62-e8ab-465b-b340-b6d0b4458622.jpg",
+        "frames": [
+          {
+            "target": "./assets/lessons/l1-05/l1-05-v02-pokretlo-przy-lock.jpg",
+            "title": "Pokrętło przy LOCK i przełącznik LOCK",
+            "width": 800,
+            "height": 480,
+            "alt": "Góra aparatu: po lewej pokrętło trybów, po prawej duże okrągłe pokrętło i obok niego mały przełącznik z napisem LOCK",
+            "markers": [
+              {
+                "x": 66.0,
+                "y": 64.5,
+                "width": 24,
+                "height": 40,
+                "kind": "halo"
+              },
+              {
+                "x": 84.5,
+                "y": 46.0,
+                "width": 11,
+                "height": 18,
+                "kind": "halo"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "L1-04-V09",
+        "step": "L1-10-POMOC",
+        "title": "Ikona w lewym dolnym rogu ekranu",
+        "note": "Ten sam plik co L1-04-V09. Rysunek z instrukcji Canon (D-056); plik lokalny, do podmiany. Bez pliku aplikacja pokazuje jawne miejsce na brakujący materiał.",
+        "localOnly": true,
+        "frames": [
+          {
+            "target": "./assets/lessons/l1-04/l1-04-v09-migawka-dotykowa-canon.png",
+            "title": "Ikona w lewym dolnym rogu ekranu",
+            "width": 1298,
+            "height": 1148,
+            "alt": "Ekran aparatu i palec dotykający ikony w lewym dolnym rogu"
           }
         ]
       }

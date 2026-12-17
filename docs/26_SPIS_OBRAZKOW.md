@@ -191,6 +191,8 @@ Do wymiany przy komercjalizacji wszystkie są ekranami lub rysunkiem aparatu, cz
 
 Stan: zakres zatwierdzony (D-099, brama 1); tekst lekcji jeszcze nie istnieje. Gotowe źródła: `docs/L1-10_ZRODLA_INSTRUKCJA.md`.
 
+Aktualizacja 17.12.2026: tekst lekcji istnieje (`docs/L1-10_ZATRZYMUJE_RUCH_NA_ZDJECIU.md`, D-102). Od 17.12.2026 V01 to para obrazów z Higgsfield (Nano Banana 3), nie zdjęcie z aparatu Ani (D-102). Materiały: `docs/L1-10_KARTA_WIZUALNO_PRODUKCYJNA.md` i `docs/16_ASSET_MANIFEST.md`.
+
 - **Cel** (`docs/12_PROGRAM_POZIOMU_1.md`): „zobaczyć wpływ czasu naświetlania na poruszający się obiekt.”
 - **Cel** (`docs/09_DECISIONS.md`, D-099): „Ania widzi, że krótki czas zatrzymuje ruch, a dłuższy zostawia smugę.”
 - **Temat** (`docs/12_PROGRAM_POZIOMU_1.md`): „Zakres: Tv, krótszy i dłuższy czas, ruch obiektu a poruszenie aparatu. To lekcja czasu; nie dokładamy jeszcze śledzenia osoby zbliżającej się do aparatu.”

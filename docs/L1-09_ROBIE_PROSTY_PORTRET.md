@@ -27,7 +27,7 @@ Poproś kogoś bliskiego, żeby spokojnie usiadł na krześle przy oknie. Za tą
 
 Kurs pokazuje portret kobiety przy oknie. Światło pada z boku, więc jedna strona twarzy jest jaśniejsza. Tło jest miękkie i nie odciąga uwagi. Oko bliższe aparatowi jest ostre — w powiększeniu widać pojedyncze rzęsy.
 
-Do tego zdjęcia nie potrzeba niczego nowego. Światło z boku znasz z lekcji 6, rozmyte tło z lekcji 7, punkt ostrości z lekcji 4. Nowe jest tylko jedno: **gdzie postawić punkt ostrości.**
+Do tego zdjęcia nie potrzeba niczego nowego. Światło z boku znasz z [[L1-06-S03|lekcji 6]], rozmyte tło z [[L1-07|lekcji 7]], punkt ostrości z [[L1-04|lekcji 4]]. Nowe jest tylko jedno: **gdzie postawić punkt ostrości.**
 
 Tło może być miękkie jak kocyk. Oczy na portrecie wolimy jednak wyraźne.
 
@@ -38,7 +38,7 @@ L1-09-V01: portret przy oknie; pod nim powiększenie bliższego oka (wycinek teg
 
 ## L1-09-S02 — Posadź osobę przy oknie
 
-1. Ustaw krzesło tak, żeby okno było z boku osoby — jak [[L1-06-S03|światło z boku]] w lekcji 6.
+1. Ustaw krzesło tak, żeby okno było z boku osoby — jak światło z boku w [[L1-06-S03|lekcji 6]].
    → Jedna strona twarzy jest jaśniejsza, druga w delikatnym cieniu.
 2. Sprawdź, co jest za osobą. Im dalej tło, tym bardziej się rozmyje — tak jak w [[L1-07|lekcji 7]].
 

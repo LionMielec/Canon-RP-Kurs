@@ -113,5 +113,18 @@ Ten plik jest rejestrem materiałów wizualnych przypisanych do konkretnych lekc
 | L1-09-V02 | Schemat z góry w dwóch panelach, jeden pod drugim: „F1.8” i „F2.8”; aparat, głowa około 1 m od aparatu, lekko obrócona; nos, bliższe oko, dalsze oko, ucho; jasne pole zasięgu ostrości przez bliższe oko; elementy poza polem jaśniejsze, jak L1-08-V02; proporcje z rachunku w karcie L1-09 (S04) | schemat SVG | własny schemat, `production/l1-09/v02/` | WŁASNE | `assets/lessons/l1-09/l1-09-v02-blizsze-oko.svg` | `APPROVED (D-096)` |
 | L1-09-V03 | Karta przed ćwiczeniem: „Okno z boku → F2.8 → punkt na bliższym oku → zdjęcie → jedna zmiana → powiększ oko” (koniec S06) | komponent UI | bez osobnego pliku, jak L1-08-V03 | — | komponent aplikacji | `APPROVED (D-097)` |
 
+## L1-10 — Zatrzymuję ruch na zdjęciu
+
+| ID | Zastosowanie | Typ | Źródło / brak | Pochodzenie | Docelowa ścieżka | Status |
+|---|---|---|---|---|---|---|
+| L1-10-V01 | Ten sam cienki strumień wody z kranu nad zlewem, aparat w tym samym miejscu: 1/60 — woda gładką smugą, 1/500 — zatrzymane krople (S01); pełne kadry 1200×800 | 2 obrazy generowane | Higgsfield, model Nano Banana 3, 17.12.2026, 4992×3328; 1/60: generacja 0eb1353f-6fa2-4424-b4dd-e6f524145295 (powstała z obrazu 1/500, zmienia się tylko woda); 1/500: generacja 27ba77a9-c1d9-451e-a164-b8823c8a9109; pliki ze skryptu `production/l1-10/prepare_l1_10_v01.sh` | GENEROWANE (Higgsfield, 17.12.2026) — licencja do potwierdzenia przed komercjalizacją (jak D-071) | `assets/lessons/l1-10/l1-10-v01-160.jpg`, `l1-10-v01-1500.jpg` | `APPROVED (D-102)` |
+| L1-10-V01 (wycinki dołu strumienia) | Dół strumienia z tych samych obrazów, pod każdym pełnym kadrem (S01): 1650×1100 od punktu x 1658, y 1640 oryginału → 1200×800; identyczne miejsce w obu; przy 1/500 kilka całych kropel | 2 wycinki | te same oryginały; skrypt `production/l1-10/prepare_l1_10_v01.sh` | GENEROWANE (Higgsfield, 17.12.2026) — jak pełne kadry | `assets/lessons/l1-10/l1-10-v01-160-dol.jpg`, `l1-10-v01-1500-dol.jpg` | `APPROVAL_PENDING` |
+| L1-10-V02 | Pokrętło trybów z zaznaczonym napisem Tv (S02); ten sam wycinek co L1-07-V02; oznaczenie „halo” rysuje aplikacja: x 49,2 %, y 32,8 %, 8,5 × 11 % | zdjęcie z oznaczeniem | zdjęcie aparatu Ani `fbe2fd62-e8ab-465b-b340-b6d0b4458622.jpg`; skrypt `production/l1-10/prepare_l1_10_v02.sh` | WŁASNE | `assets/lessons/l1-10/l1-10-v02-pokretlo-tv.jpg` | `APPROVAL_PENDING` |
+| L1-10-V03 | Dolny pasek ekranu: „1/125”, „F4.0”, skala jasności; oznaczenie na „1/125” (S03) | rysunek z instrukcji | instrukcja PL, s. 98, krok 4; skrypt `production/l1-10/prepare_l1_10_canon.sh` | CANON — DO PODMIANY (tylko lokalnie, D-056) | `assets/lessons/l1-10/l1-10-v03-czas-canon.png` | `APPROVAL_PENDING` |
+| L1-10-V04 | Karta przed ćwiczeniem: „1/60 → 1/500 → porównaj dół strumienia” (koniec S05) | komponent UI | bez osobnego pliku, jak L1-07-V04 | — | komponent aplikacji | `APPROVAL_PENDING` |
+| L1-10-V05 | Dolny pasek ekranu: „1/500” i migające „F4.0” — za ciemno; oznaczenie na liczbie przy F (S05, pomoc) | rysunek z instrukcji | instrukcja PL, s. 99; skrypt `production/l1-10/prepare_l1_10_canon.sh` | CANON — DO PODMIANY (tylko lokalnie, D-056) | `assets/lessons/l1-10/l1-10-v05-miga-f-canon.png` | `APPROVAL_PENDING` |
+
+Materiały z wcześniejszych lekcji w L1-10, bez nowych plików: L1-02-V04, L1-07-V03, L1-04-V08, L1-02-V03, L1-05-V02, L1-04-V09 (karta L1-10).
+
 ## Następny wpis
 Kolejne assety dopisywać przy opracowywaniu następnej lekcji. Nie tworzyć osobnego, równoległego rejestru.
