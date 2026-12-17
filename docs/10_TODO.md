@@ -197,7 +197,7 @@ Wcześniejsze sekcje są historyczne; role według D-047.
 - [ ] Pełne potwierdzenie D-088 na iPhonie Ani — przy wgraniu L1-10.
 
 ## OTWARTE PO 17.12.2026
-- [ ] L1-10: odbiór w aplikacji (brama 3) — gałąź wip/l1-10; wycinki V01, V02, V03, V04 i V05 czekają na akceptację.
+- [x] L1-10: odbiór w aplikacji (brama 3) — gałąź wip/l1-10; wycinki V01, V02, V03, V04 i V05 czekają na akceptację. — D-104, 17.12.2026
 - [ ] L1-10 na aparacie: punkt 6 (jasność przy 1/500), 11 (pasy przy świetle lampy) i 12 ([C.Fn I-6]) z listy w docs/L1-10_ZRODLA_INSTRUKCJA.md.
 - [ ] L1-10: link do L1-11 w zakończeniu („w następnej lekcji”), gdy L1-11 powstanie (D-103).
 - [ ] L1-13: sześć par zdjęć.

@@ -1145,3 +1145,12 @@ Zasada: **para zmienia tylko jedno — czas.**
 - L1-10: „w następnej lekcji” bez linku do czasu powstania L1-11.
 
 Zasada: **nowa lekcja domyka odsyłacze w starszych.**
+
+## D-104 — L1-10: odbiór w aplikacji i publikacja
+Zatwierdzone 17.12.2026. Uzupełnia D-102 i D-103.
+
+- Lekcja L1-10 odebrana przez właściciela w lokalnym podglądzie 17.12.2026 (brama 3), razem z wycinkami V01 oraz materiałami V02, V03, V04 i V05.
+- Gałąź wip/l1-10 scalona do main; kurs z lekcją 10 i uzupełnionymi odsyłaczami w lekcjach 4, 7, 8 i 9 wgrany na serwer skryptem production/hosting/deploy.sh (D-082).
+- Do sprawdzenia na aparacie: punkty 6, 11 i 12 z listy w docs/L1-10_ZRODLA_INSTRUKCJA.md.
+
+Zasada: **odebrane, scalone, na serwerze.**

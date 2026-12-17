@@ -361,3 +361,25 @@ Nowa rozmowa w projekcie claude.ai (D-068). Claude w czacie czyta całą aktywn�
 
 ### Start następnej sesji
 Kontynuacja w projekcie claude.ai. Claude w czacie czyta całą aktywną dokumentację. Następny cel: sesja zdjęciowa L1-10 przy kranie (dzień).
+
+## HANDOFF 17.12.2026 — L1-10
+
+### Wykonane
+- Tekst i materiały L1-10 „Zatrzymuję ruch na zdjęciu” (D-102), odsyłacze w lekcjach 4, 7, 8 i 9 (D-103), odbiór właściciela w lokalnym podglądzie, scalenie wip/l1-10 do main i wgranie na serwer (D-104).
+- Poprawiony test app/tests/back-bar.cjs (tekst odsyłacza po D-103).
+
+### Uwagi
+- Nano Banana 3 działa w Higgsfield właściciela, 2 kredyty za obraz 4K. Najlepszy sposób na parę: najpierw jeden obraz, potem z niego wersja ze zmianą jednej rzeczy.
+- Claude w czacie może oglądać obrazy z Higgsfield przez wbudowaną przeglądarkę na Macu, gdy aplikacja Claude jest otwarta.
+- Podgląd lokalny musi działać także po zakończeniu odpowiedzi Mechanika, żeby właściciel mógł zrobić odbiór.
+
+### Otwarte
+- Sześć par zdjęć do L1-13 i próba zdjęcia idącej Ani do L1-11 w Nano Banana 3 — lista scen i limit kosztu czekają na zgodę właściciela.
+- Zakres L1-11 (brama 1).
+- L1-10 na aparacie: punkty 6, 11 i 12 z listy w docs/L1-10_ZRODLA_INSTRUKCJA.md.
+- Pełne potwierdzenie D-088 na iPhonie: ikona kursu pokazuje lekcję 10 bez ponownego dodawania.
+- Audyt źródeł lekcji 1–8.
+- Bez zmian z handoffu 14.11.2026: L1-07–L1-09 na aparacie; etapy 3–4 sprawdzania (L1-04–L1-06) i poprawka po nich; stara wersja L1-01 i L1-02 na ChatGPT Sites; co jeszcze może dać serwer; ewentualne rozszerzenie D-056 na rodzinę; stałe wczytywanie klucza administratora SSH na Macu.
+
+### Start następnej sesji
+Nowa rozmowa w projekcie claude.ai (D-068). Claude w czacie czyta całą aktywną dokumentację. Następny cel: do decyzji właściciela.

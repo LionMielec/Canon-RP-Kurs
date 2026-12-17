@@ -1,6 +1,6 @@
 # Canon RP kurs — STATUS
 
-Stan na: 2026-11-14
+Stan na: 2026-12-17
 
 ## Koniec sesji — 30.09.2026
 Sposób produkcji materiałów L1-03 rozwiązany: render 3D w Blenderze 4.5 LTS (D-051). Ujęcie próbne V04A odebrane. Pozostałe kadry V01–V04B czekają na decyzje właściciela i rendery finalne, V05 do przygotowania. Szczegóły w handoffie 30.09.2026.
@@ -119,6 +119,8 @@ Szczegóły w handoffie 01.11.2026 (L1-09).
 
 Szczegóły w handoffie 14.11.2026.
 
-## Stan — 17.12.2026 (L1-10)
-- L1-10 „Zatrzymuję ruch na zdjęciu”: tekst i para V01 z Higgsfield zatwierdzone (D-102); odsyłacze w lekcjach 4, 7, 8 i 9 uzupełnione (D-103).
-- Wdrożona na gałęzi wip/l1-10; czeka na odbiór w aplikacji (brama 3). Nieopublikowana, nie w main.
+## Koniec sesji — 17.12.2026 (L1-10)
+- L1-10 „Zatrzymuję ruch na zdjęciu” odebrana, w main i na serwerze (D-102–D-104); odsyłacze w lekcjach 4, 7, 8 i 9 uzupełnione (D-103).
+- Następny cel: do decyzji właściciela.
+
+Szczegóły w handoffie 17.12.2026 (L1-10).

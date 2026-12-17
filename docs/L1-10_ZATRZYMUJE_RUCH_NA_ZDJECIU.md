@@ -1,7 +1,7 @@
 # L1-10 — Zatrzymuję ruch na zdjęciu
 
 **Poziom 1 · Radzę sobie z ruchem**
-**Status:** TEKST ZATWIERDZONY — 19.11.2026 (D-102); CZEKA NA ODBIÓR W APLIKACJI
+**Status:** ODEBRANA W APLIKACJI — 17.12.2026 (D-104); PUNKTY DO SPRAWDZENIA NA APARACIE W ŹRÓDŁACH L1-10
 **Czas:** około 15 minut
 
 ## Cel lekcji

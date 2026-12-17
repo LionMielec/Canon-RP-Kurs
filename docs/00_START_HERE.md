@@ -1,6 +1,6 @@
 # Zacznij tutaj
 
-**Stan 14.11.2026:** projekt pracuje w nowym układzie (D-047). Paweł podejmuje decyzje końcowe, Claude w czacie (projekt claude.ai) jest architektem i audytorem, Claude Code implementuje. Dokumentacja i kod aplikacji są w jednym repozytorium; kod w `app/dist/`.
+**Stan 17.12.2026:** projekt pracuje w nowym układzie (D-047). Paweł podejmuje decyzje końcowe, Claude w czacie (projekt claude.ai) jest architektem i audytorem, Claude Code implementuje. Dokumentacja i kod aplikacji są w jednym repozytorium; kod w `app/dist/`.
 
 ## Najpierw przeczytaj
 1. [14 — najnowszy handoff](14_PRZEKAZANIE_SESJI.md) — aktualny stan jest na końcu pliku
@@ -25,7 +25,7 @@ Dokumenty historyczne są w `docs/archiwum/` (D-068).
 - L1-09 — odebrana w aplikacji 01.11.2026 (D-097); w main i na serwerze.
 - L1-04–L1-09 — czekają na sprawdzenie na aparacie Ani.
 - Hosting gotowy (D-082), odświeżanie na iPhonie naprawione (D-088); iPhone Ani podłączony 14.11.2026 (D-100); etapy 3–4 sprawdzania na aparacie, gdy aparat będzie dostępny.
-- L1-10 — stan na 17.12.2026: tekst i V01 zatwierdzone (D-102); wdrożona na gałęzi wip/l1-10, czeka na odbiór w aplikacji (brama 3); nieopublikowana.
+- L1-10 — odebrana w aplikacji 17.12.2026 (D-104); w main i na serwerze; czeka na sprawdzenie na aparacie (punkty 6, 11 i 12).
 - L1-11–L1-14 — program roboczy, analizowany kolejno.
 
 ## Zasady, których nie otwieramy ponownie
