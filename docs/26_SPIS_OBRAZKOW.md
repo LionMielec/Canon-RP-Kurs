@@ -212,7 +212,7 @@ Aktualizacja 17.12.2026: tekst lekcji istnieje (`docs/L1-10_ZATRZYMUJE_RUCH_NA_Z
 - **Temat:** „Zakres: Servo AF, podążanie za osobą, ponowne sprawdzenie twarzy w powiększeniu. Krótki czas i śledzenie ostrości rozwiązują różne problemy; żadne z nich osobno nie gwarantuje wyniku.”
 - **Ćwiczenie:** „w świetle dziennym sfotografuj osobę idącą spokojnie w Twoim kierunku. Zacznij od Tv i 1/500 s z Auto ISO. Porównaj kilka osobnych zdjęć; obsługa serii może być dodatkiem później.”
 - **Czego NIE uczyć:** osobnego zapisu brak. Jedyne zdanie ograniczające: „obsługa serii może być dodatkiem później.”
-- **Materiały (stan 17.12.2026):** próby odtworzenia twarzy Ani z 22.11.2026 (Nano Banana Pro, Soul 2, Face Swap) odrzucone przez właściciela. PROPOZYCJA: jedna próba w Nano Banana 3; w razie niepowodzenia prawdziwe zdjęcie Ani.
+- **Materiały (stan 26.12.2026):** para z idącą Anią zatwierdzona (D-106); pliki w review/l1-11/.
 
 ### L1-12 — Fotografuję w domu, gdy jest ciemniej
 
@@ -222,7 +222,7 @@ Aktualizacja 17.12.2026: tekst lekcji istnieje (`docs/L1-10_ZATRZYMUJE_RUCH_NA_Z
 - **Temat:** „Zakres: Auto ISO, możliwa ziarnistość, poruszenie i szukanie światła. Wyższe ISO nie dodaje światła do sceny. Nie tworzymy sztywnej reguły „zawsze najniższe ISO”.”
 - **Ćwiczenie:** „sfotografuj nieruchomy przedmiot głębiej w pokoju i bliżej okna. Zapisz lub odczytaj czas oraz ISO dobrane przez aparat, a następnie porównaj czytelność szczegółów. Nie wymagamy, aby każda para pokazała wyraźne ziarno.”
 - **Czego NIE uczyć:** „Nie tworzymy sztywnej reguły „zawsze najniższe ISO”.” Innego zapisu brak.
-- **Materiały (stan 17.12.2026):** para „kubek przy oknie i kubek głęboko w pokoju” zatwierdzona przez właściciela 22.11.2026; jest w Higgsfield, w projekcie „Canon RP kurs – zapas zdjęć L1-11–L1-13”, jeszcze nie w repozytorium.
+- **Materiały (stan 26.12.2026):** para z kubkiem zatwierdzona przez właściciela 22.11.2026; kopie w review/l1-12/ (generacje 6bb5c15d-c2e1-442e-9244-28a9024561bf i 71318fa0-2b69-46f1-9ec0-e3cc78cc2f59). Do ponownej oceny: drugie zdjęcie pokazuje to samo miejsce przy oknie, tylko ciemniejsze, a nie kubek głęboko w pokoju.
 
 ### L1-13 — Rozpoznaję problem i poprawiam jedną rzecz
 
@@ -232,6 +232,8 @@ Aktualizacja 17.12.2026: tekst lekcji istnieje (`docs/L1-10_ZATRZYMUJE_RUCH_NA_Z
 - **Temat:** „Zakres: za ciemno/za jasno; ostre tło zamiast obiektu; możliwe poruszenie aparatu lub ruch obiektu; tło mniej rozmyte, niż planowano. Oddzielamy obserwację od przypuszczalnej przyczyny.”
 - **Ćwiczenie:** „wybierz wcześniejsze zdjęcie, nazwij jeden problem i powtórz ujęcie po jednej celowej zmianie. Korzystaj z odpowiedniej wcześniejszej lekcji.”
 - **Czego NIE uczyć:** „Bez automatycznego resetowania aparatu.” (z wiersza „Źródła”). Innego zapisu brak.
+
+Aktualizacja 26.12.2026: wszystkie sześć par gotowych i zatwierdzonych (D-105); pliki w review/l1-13/. Propozycja niżej jest historyczna.
 
 Materiały — PROPOZYCJA z 17.12.2026, czeka na zgodę właściciela. Same przedmioty, bez ludzi. Najpierw dobre zdjęcie, potem z niego wersja z jednym błędem. Model Nano Banana 3, 4K, 2 kredyty za obraz; razem z próbą do L1-11 około 26 kredytów, limit 50.
 
@@ -244,7 +246,7 @@ Materiały — PROPOZYCJA z 17.12.2026, czeka na zgodę właściciela. Same prze
 | poruszył się przedmiot | piłka tocząca się po stole | rozmazana tylko piłka |
 | tło za mało rozmyte | świeca, za nią kuchnia | kuchnia prawie ostra |
 
-Zakres L1-11 i L1-13 nie jest jeszcze zatwierdzony (brama 1); zdjęcia będą zapasem.
+Zakres L1-11 zatwierdzony 26.12.2026 (D-107). Zakres L1-13 nie jest jeszcze zatwierdzony (brama 1); zdjęcia są zapasem.
 
 ### L1-14 — Moja pierwsza mała sesja
 

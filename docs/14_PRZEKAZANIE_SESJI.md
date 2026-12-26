@@ -383,3 +383,28 @@ Kontynuacja w projekcie claude.ai. Claude w czacie czyta całą aktywną dokumen
 
 ### Start następnej sesji
 Nowa rozmowa w projekcie claude.ai (D-068). Claude w czacie czyta całą aktywną dokumentację. Propozycja na start: zgoda na listę scen i zdjęcia do L1-13, zaczynając od pary „za ciemno”; potem zakres L1-11 (brama 1). Decyduje właściciel.
+
+## HANDOFF 26.12.2026 — zdjęcia do L1-11 i L1-13, zakres L1-11
+
+### Wykonane
+- L1-13: sześć par zdjęć (D-105). L1-11: para z idącą Anią (D-106) i zakres (D-107).
+- Źródła L1-11 przeczytane w instrukcji Canon PL i EN (docs/L1-11_ZRODLA_INSTRUKCJA.md).
+- Para do L1-12 skopiowana z Higgsfield do review/l1-12/.
+- D-088 potwierdzone na iPhonie Ani.
+
+### Uwagi
+- Aplikacja i serwer bez zmian; ostatnia opublikowana lekcja to L1-10.
+- Claude w czacie może pobierać i oglądać obrazy z Higgsfield przez narzędzie Higgsfield (sandbox), także bez przeglądarki na Macu.
+- Kwiat, piłka i idąca Ania: Higgsfield za pierwszym razem robił za słabą nieostrość. Skuteczne sposoby są w skryptach w production/l1-11/ i production/l1-13/.
+- Skrypty sprawdzone tylko częściowo: gotowe zdjęcia powstały tymi samymi obliczeniami, ale uporządkowane wersje skryptów uruchomiono na obrazach zastępczych, nie na pełnych oryginałach. Oryginały 4K są w Higgsfield.
+- Instrukcja podaje pomarańczowy kolor przy braku ostrości; na aparacie Ani był czerwony. Dlatego kolory przy SERVO sprawdzamy na aparacie przed napisaniem tekstu.
+- Właściciel nie miał aparatu pod ręką 26.12.2026.
+
+### Otwarte
+- L1-11: 9 pytań do sprawdzenia na aparacie, potem tekst i karta (brama 2).
+- L1-12: ponowna ocena pary z kubkiem. L1-13: zakres (brama 1).
+- L1-10 na aparacie: punkty 6, 11 i 12.
+- Bez zmian z handoffu 17.12.2026: audyt źródeł lekcji 1–8; L1-07–L1-09 na aparacie; etapy 3–4 sprawdzania (L1-04–L1-06) i poprawka po nich; stara wersja L1-01 i L1-02 na ChatGPT Sites; co jeszcze może dać serwer; ewentualne rozszerzenie D-056 na rodzinę; stałe wczytywanie klucza administratora SSH na Macu.
+
+### Start następnej sesji
+Nowa rozmowa w projekcie claude.ai (D-068). Claude w czacie czyta całą aktywną dokumentację. Jeśli aparat jest pod ręką: sprawdzenie L1-11, jedno pytanie naraz, przy okazji punkty z L1-10. Jeśli nie: propozycja — zakres L1-12 i ocena pary z kubkiem. Decyduje właściciel.

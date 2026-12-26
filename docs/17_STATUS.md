@@ -1,6 +1,6 @@
 # Canon RP kurs — STATUS
 
-Stan na: 2026-12-17
+Stan na: 2026-12-26
 
 ## Koniec sesji — 30.09.2026
 Sposób produkcji materiałów L1-03 rozwiązany: render 3D w Blenderze 4.5 LTS (D-051). Ujęcie próbne V04A odebrane. Pozostałe kadry V01–V04B czekają na decyzje właściciela i rendery finalne, V05 do przygotowania. Szczegóły w handoffie 30.09.2026.
@@ -124,3 +124,11 @@ Szczegóły w handoffie 14.11.2026.
 - Następny cel: do decyzji właściciela.
 
 Szczegóły w handoffie 17.12.2026 (L1-10).
+
+## Koniec sesji — 26.12.2026
+- Zdjęcia do L1-13 (sześć par) i do L1-11 (idąca Ania) gotowe i zatwierdzone (D-105, D-106).
+- Zakres L1-11 zatwierdzony (D-107); źródła z instrukcji Canon w docs/L1-11_ZRODLA_INSTRUKCJA.md.
+- D-088 potwierdzone także na iPhonie Ani.
+- Następny cel: sprawdzenie L1-11 na aparacie Ani, potem tekst lekcji.
+
+Szczegóły w handoffie 26.12.2026.

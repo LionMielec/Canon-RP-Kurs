@@ -194,12 +194,19 @@ Wcześniejsze sekcje są historyczne; role według D-047.
 
 ## OTWARTE PO 14.11.2026
 - [x] L1-10: sesja zdjęciowa V01 przy kranie (dzień, światło z okna, lampa wyłączona), potem odpowiedzi właściciela na pytania tak/nie i dalsza praca nad lekcją. — sesja 15.11.2026; V01 ostatecznie z Higgsfield (D-102)
-- [ ] Pełne potwierdzenie D-088 na iPhonie Ani — przy wgraniu L1-10. Lekcja 10 wgrana 17.12.2026; do sprawdzenia na telefonie Ani.
+- [x] Pełne potwierdzenie D-088 na iPhonie Ani. — 26.12.2026: na iPhonie Ani widać lekcję 10
 
 ## OTWARTE PO 17.12.2026
 - [x] L1-10: odbiór w aplikacji (brama 3) — gałąź wip/l1-10; wycinki V01, V02, V03, V04 i V05 zaakceptowane. — D-104, 17.12.2026
 - [ ] L1-10 na aparacie: punkt 6 (jasność przy 1/500), 11 (pasy przy świetle lampy) i 12 ([C.Fn I-6]) z listy w docs/L1-10_ZRODLA_INSTRUKCJA.md.
 - [ ] L1-10: link do L1-11 w zakończeniu („w następnej lekcji”), gdy L1-11 powstanie (D-103).
-- [ ] L1-13: sześć par zdjęć w Nano Banana 3 — propozycja scen w docs/26_SPIS_OBRAZKOW.md; czeka na zgodę właściciela na listę i limit 50 kredytów (razem z próbą do L1-11).
-- [ ] L1-11: jedna próba zdjęcia idącej Ani w Nano Banana 3; jeśli twarz nie będzie jej, do lekcji idzie prawdziwe zdjęcie Ani.
+- [x] L1-13: sześć par zdjęć. — D-105, 26.12.2026
+- [x] L1-11: próba zdjęcia idącej Ani w Nano Banana 3. — twarz zaakceptowana, para zatwierdzona (D-106), 26.12.2026
 - [ ] Adres e-mail autora widoczny przy commitach w publicznym repozytorium — decyzja właściciela, czy ukryć przy kolejnych zmianach (niepilne).
+
+## OTWARTE PO 26.12.2026
+- [ ] L1-11: sprawdzenie na aparacie Ani — 9 pytań z listy w docs/L1-11_ZRODLA_INSTRUKCJA.md. Potrzebny aparat i osoba, która podejdzie do aparatu.
+- [ ] L1-11: tekst lekcji i karta (brama 2) — po sprawdzeniu na aparacie.
+- [ ] L1-12: ponowna ocena pary z kubkiem (review/l1-12/). Oba zdjęcia pokazują to samo miejsce przy oknie, drugie jest tylko ciemniejsze; nie pokazuje kubka głęboko w pokoju. Na kubku jest angielski napis „QUIET MORNINGS”. Decyzja właściciela przy zakresie L1-12.
+- [ ] L1-13: zakres (brama 1).
+- [ ] Higgsfield: konto w planie Standby, 784,89 kredytu (26.12.2026). Następne odnowienie prawdopodobnie około 10.01.2027; ważność kredytów po tej dacie niepotwierdzona.

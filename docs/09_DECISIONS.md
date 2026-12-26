@@ -1155,3 +1155,42 @@ Zatwierdzone 17.12.2026. Uzupełnia D-102 i D-103.
 - Do sprawdzenia na aparacie: punkty 6, 11 i 12 z listy w docs/L1-10_ZRODLA_INSTRUKCJA.md.
 
 Zasada: **odebrane, scalone, na serwerze.**
+
+## D-105 — L1-13: sześć par zdjęć zatwierdzonych (zapas)
+Zatwierdzone 26.12.2026. Realizuje D-050. Zakres L1-13 (brama 1) nadal niezatwierdzony.
+
+- Sześć par „dobre zdjęcie / to samo z jednym błędem”, same przedmioty: za ciemno (filiżanka), za jasno (ciasto), ostre nie to, co trzeba (gerbera i regał), drgnął aparat (książka i okulary), poruszył się przedmiot (piłka), tło za mało rozmyte (świeca i kuchnia).
+- Dobre zdjęcia: Higgsfield, Nano Banana 3. Błędy w parach 1, 2, 4 i 5 policzone z dobrego zdjęcia, bo Higgsfield robił je za słabo i zmieniał przy tym kolory; w parach 3 i 6 z Higgsfield (w parze 3 dodatkowo wygładzone płatki).
+- Para 6: na prośbę właściciela usunięte brytyjskie gniazdko, kabel i znaczek na czajniku.
+- Numery generacji i sposób: production/l1-13/build_l1_13_pary.py. Gotowe pliki 1200 × 800: review/l1-13/.
+- Koszt: 28 kredytów.
+
+Zasada: **para zmienia tylko jedną rzecz; błąd, który da się policzyć, liczymy.**
+
+## D-106 — L1-11: para zdjęć z idącą Anią zatwierdzona
+Zatwierdzone 26.12.2026. Zmienia ustalenie z 22.11.2026, że AI nie odtwarza twarzy Ani.
+
+- Twarz Ani w Nano Banana 3 zaakceptowana przez właściciela. Sposób: zdjęcie jej twarzy (media 95da5ce1-f3ac-4bc0-81a7-f5046fdaf970) i zatwierdzony portret z L1-09 (generacja a62de71e-2c9e-4ece-b480-e0f8ac68cc67) jako wzorce, bez wytrenowanej postaci; kolejne obrazy robione z już zaakceptowanego.
+- Para: na jednym zdjęciu twarz Ani ostra, na drugim ostrość została za nią. Nieostrość policzona; celowo wyraźna, żeby była widoczna na telefonie, na prawdziwych zdjęciach może być słabsza.
+- Pod każdym zdjęciem powiększenie twarzy z tego samego miejsca.
+- Numery generacji i sposób: production/l1-11/build_l1_11_v01.py. Gotowe pliki 1200 × 800: review/l1-11/.
+- Koszt: 8 kredytów.
+
+Zasada: **ostrość idzie za osobą albo zostaje z tyłu — to widać na twarzy.**
+
+## D-107 — L1-11: zakres zatwierdzony (brama 1)
+Zatwierdzone 26.12.2026. Lekcja zostaje w programie.
+
+- Tytuł: „Ostre zdjęcie kogoś, kto idzie w moją stronę” (w programie: „Fotografuję idącą osobę”).
+- Cel: Ania robi zdjęcie osoby, która się do niej zbliża, z ostrą twarzą.
+- Nowa rzecz: SERVO — dopóki spust jest wciśnięty do połowy, ostrość podąża za osobą.
+- Sposób: wariant B — metoda z twarzą („+Śledzenie”); aparat sam znajduje twarz i za nią idzie. Odrzucony wariant A (jeden punkt ostrości utrzymywany na twarzy).
+- Punkt startowy: Tv, znacznik przy 0, jeden punkt ostrości, ONE SHOT (koniec L1-10). Czas 1/500.
+- Ćwiczenie „To samo przejście dwa razy”: na dworze, w dzień, w cieniu albo przy chmurach; osoba idzie spokojnie prosto do Ani, z około 6 do około 3 metrów. Raz ONE SHOT, raz SERVO; za każdym razem spust do połowy, gdy osoba rusza, trzymanie i dociśnięcie, gdy jest blisko. Zmienia się tylko ONE SHOT / SERVO. Porównanie twarzy w powiększeniu.
+- Sprawdzenie: Ania wskazuje zdjęcie z ostrą twarzą i mówi dlaczego.
+- Na koniec: powrót do ONE SHOT i jednego punktu ostrości.
+- Pomijamy: zdjęcia seryjne, wykrywanie oka, tryb Sport, ISO jako temat (L1-12), punkt początkowy SERVO, wybór między kilkoma twarzami.
+- Materiały kierunkowo: V01 — para z idącą Anią (D-106); V02 — ekran z SERVO (jest zdjęcie aparatu Ani: review/camera-check-2026-10-11/013.jpg); V03 — wybór metody z twarzą; V04 — ramka na twarzy; V05 — karta przed ćwiczeniem.
+- Warunek właściciela: wszystkie szczegóły, np. kolor ramki, zgadzają się z rzeczywistością. Źródła i lista do sprawdzenia na aparacie: docs/L1-11_ZRODLA_INSTRUKCJA.md. Tekst lekcji powstaje po sprawdzeniu na aparacie Ani.
+
+Zasada: **ktoś idzie w moją stronę — włączam SERVO i trzymam spust do połowy.**

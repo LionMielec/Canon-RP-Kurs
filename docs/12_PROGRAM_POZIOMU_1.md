@@ -156,6 +156,8 @@ Zakres: Tv, krótszy i dłuższy czas, ruch obiektu a poruszenie aparatu. To lek
 
 ### L1-11. Fotografuję idącą osobę
 
+Zakres zatwierdzony 26.12.2026 (D-107). Zmiana względem programu: nowy tytuł, metoda z twarzą, ćwiczenie „To samo przejście dwa razy” (ONE SHOT i SERVO).
+
 **Cel:** połączyć krótki czas ze śledzeniem ostrości.
 
 Zakres: Servo AF, podążanie za osobą, ponowne sprawdzenie twarzy w powiększeniu. Krótki czas i śledzenie ostrości rozwiązują różne problemy; żadne z nich osobno nie gwarantuje wyniku.
